@@ -1,0 +1,360 @@
+{
+ "alpha": {
+  "n": 39,
+  "r2": 0.22174267888507926,
+  "beta": {
+   "Intercept": -0.0,
+   "zfa": 0.471
+  },
+  "p": {
+   "Intercept": 1.0,
+   "zfa": 0.0025
+  },
+  "ci": {
+   "Intercept": [
+    -0.29,
+    0.29
+   ],
+   "zfa": [
+    0.177,
+    0.765
+   ]
+  }
+ },
+ "alpha+base": {
+  "n": 39,
+  "r2": 0.2223887876823083,
+  "beta": {
+   "Intercept": -0.0,
+   "zfa": 0.469,
+   "zbase": -0.026
+  },
+  "p": {
+   "Intercept": 1.0,
+   "zfa": 0.0031,
+   "zbase": 0.8637
+  },
+  "ci": {
+   "Intercept": [
+    -0.294,
+    0.294
+   ],
+   "zfa": [
+    0.169,
+    0.768
+   ],
+   "zbase": [
+    -0.325,
+    0.274
+   ]
+  }
+ },
+ "alpha+base+group": {
+  "n": 39,
+  "r2": 0.3139792000456698,
+  "beta": {
+   "Intercept": -0.283,
+   "C(g)[T.EEGNetControl]": -0.077,
+   "C(g)[T.TactileControl]": 0.047,
+   "C(g)[T.JointLearning]": 0.751,
+   "zfa": 0.373,
+   "zbase": -0.238
+  },
+  "p": {
+   "Intercept": 0.4071,
+   "C(g)[T.EEGNetControl]": 0.8638,
+   "C(g)[T.TactileControl]": 0.9198,
+   "C(g)[T.JointLearning]": 0.1157,
+   "zfa": 0.0198,
+   "zbase": 0.1999
+  },
+  "ci": {
+   "Intercept": [
+    -0.967,
+    0.402
+   ],
+   "C(g)[T.EEGNetControl]": [
+    -0.984,
+    0.83
+   ],
+   "C(g)[T.TactileControl]": [
+    -0.887,
+    0.98
+   ],
+   "C(g)[T.JointLearning]": [
+    -0.195,
+    1.697
+   ],
+   "zfa": [
+    0.063,
+    0.683
+   ],
+   "zbase": [
+    -0.609,
+    0.132
+   ]
+  }
+ },
+ "alpha+group": {
+  "n": 39,
+  "r2": 0.27840677624580745,
+  "beta": {
+   "Intercept": -0.134,
+   "C(g)[T.EEGNetControl]": -0.06,
+   "C(g)[T.TactileControl]": -0.101,
+   "C(g)[T.JointLearning]": 0.435,
+   "zfa": 0.422
+  },
+  "p": {
+   "Intercept": 0.6773,
+   "C(g)[T.EEGNetControl]": 0.8954,
+   "C(g)[T.TactileControl]": 0.8237,
+   "C(g)[T.JointLearning]": 0.2859,
+   "zfa": 0.0079
+  },
+  "ci": {
+   "Intercept": [
+    -0.785,
+    0.516
+   ],
+   "C(g)[T.EEGNetControl]": [
+    -0.975,
+    0.855
+   ],
+   "C(g)[T.TactileControl]": [
+    -1.014,
+    0.812
+   ],
+   "C(g)[T.JointLearning]": [
+    -0.38,
+    1.25
+   ],
+   "zfa": [
+    0.118,
+    0.726
+   ]
+  }
+ },
+ "delta+base+group": {
+  "n": 39,
+  "r2": 0.22961181666069064,
+  "beta": {
+   "Intercept": -0.406,
+   "C(g)[T.EEGNetControl]": 0.054,
+   "C(g)[T.TactileControl]": 0.091,
+   "C(g)[T.JointLearning]": 0.978,
+   "zfd": 0.208,
+   "zbase": -0.316
+  },
+  "p": {
+   "Intercept": 0.2552,
+   "C(g)[T.EEGNetControl]": 0.9094,
+   "C(g)[T.TactileControl]": 0.852,
+   "C(g)[T.JointLearning]": 0.0486,
+   "zfd": 0.1975,
+   "zbase": 0.103
+  },
+  "ci": {
+   "Intercept": [
+    -1.12,
+    0.308
+   ],
+   "C(g)[T.EEGNetControl]": [
+    -0.91,
+    1.018
+   ],
+   "C(g)[T.TactileControl]": [
+    -0.898,
+    1.081
+   ],
+   "C(g)[T.JointLearning]": [
+    0.006,
+    1.95
+   ],
+   "zfd": [
+    -0.114,
+    0.531
+   ],
+   "zbase": [
+    -0.7,
+    0.067
+   ]
+  }
+ },
+ "alpha+delta+base+group": {
+  "n": 39,
+  "r2": 0.31673536660647406,
+  "beta": {
+   "Intercept": -0.274,
+   "C(g)[T.EEGNetControl]": -0.109,
+   "C(g)[T.TactileControl]": 0.054,
+   "C(g)[T.JointLearning]": 0.743,
+   "zfa": 0.425,
+   "zfd": -0.074,
+   "zbase": -0.234
+  },
+  "p": {
+   "Intercept": 0.4279,
+   "C(g)[T.EEGNetControl]": 0.8146,
+   "C(g)[T.TactileControl]": 0.9081,
+   "C(g)[T.JointLearning]": 0.1251,
+   "zfa": 0.0518,
+   "zfd": 0.7217,
+   "zbase": 0.2145
+  },
+  "ci": {
+   "Intercept": [
+    -0.971,
+    0.422
+   ],
+   "C(g)[T.EEGNetControl]": [
+    -1.047,
+    0.829
+   ],
+   "C(g)[T.TactileControl]": [
+    -0.894,
+    1.002
+   ],
+   "C(g)[T.JointLearning]": [
+    -0.218,
+    1.703
+   ],
+   "zfa": [
+    -0.004,
+    0.853
+   ],
+   "zfd": [
+    -0.494,
+    0.346
+   ],
+   "zbase": [
+    -0.611,
+    0.142
+   ]
+  }
+ },
+ "alpha+broadband+base+group (EXPL)": {
+  "n": 39,
+  "r2": 0.3149872341095661,
+  "beta": {
+   "Intercept": -0.277,
+   "C(g)[T.EEGNetControl]": -0.1,
+   "C(g)[T.TactileControl]": 0.05,
+   "C(g)[T.JointLearning]": 0.747,
+   "zfa": 0.412,
+   "zfb": -0.051,
+   "zbase": -0.237
+  },
+  "p": {
+   "Intercept": 0.4246,
+   "C(g)[T.EEGNetControl]": 0.8304,
+   "C(g)[T.TactileControl]": 0.9147,
+   "C(g)[T.JointLearning]": 0.1234,
+   "zfa": 0.0901,
+   "zfb": 0.8296,
+   "zbase": 0.2095
+  },
+  "ci": {
+   "Intercept": [
+    -0.974,
+    0.421
+   ],
+   "C(g)[T.EEGNetControl]": [
+    -1.047,
+    0.847
+   ],
+   "C(g)[T.TactileControl]": [
+    -0.899,
+    0.999
+   ],
+   "C(g)[T.JointLearning]": [
+    -0.215,
+    1.708
+   ],
+   "zfa": [
+    -0.068,
+    0.892
+   ],
+   "zfb": [
+    -0.526,
+    0.425
+   ],
+   "zbase": [
+    -0.613,
+    0.14
+   ]
+  }
+ },
+ "alpha+n_trials+n_badch+base+group (EXPL)": {
+  "n": 39,
+  "r2": 0.3774735048282851,
+  "beta": {
+   "Intercept": 0.099,
+   "C(g)[T.EEGNetControl]": -0.463,
+   "C(g)[T.TactileControl]": -0.484,
+   "C(g)[T.JointLearning]": 0.249,
+   "zfa": 0.381,
+   "zntr": 0.251,
+   "znbad": -0.226,
+   "zbase": -0.144
+  },
+  "p": {
+   "Intercept": 0.8448,
+   "C(g)[T.EEGNetControl]": 0.4249,
+   "C(g)[T.TactileControl]": 0.4604,
+   "C(g)[T.JointLearning]": 0.7247,
+   "zfa": 0.0162,
+   "zntr": 0.2858,
+   "znbad": 0.1311,
+   "zbase": 0.4815
+  },
+  "ci": {
+   "Intercept": [
+    -0.92,
+    1.117
+   ],
+   "C(g)[T.EEGNetControl]": [
+    -1.632,
+    0.705
+   ],
+   "C(g)[T.TactileControl]": [
+    -1.803,
+    0.836
+   ],
+   "C(g)[T.JointLearning]": [
+    -1.179,
+    1.676
+   ],
+   "zfa": [
+    0.075,
+    0.687
+   ],
+   "zntr": [
+    -0.221,
+    0.724
+   ],
+   "znbad": [
+    -0.523,
+    0.071
+   ],
+   "zbase": [
+    -0.555,
+    0.267
+   ]
+  }
+ },
+ "BCI2000Control: alpha+base": {
+  "n": 8,
+  "r2": 0.127701658864939,
+  "beta": {
+   "Intercept": 0.0,
+   "zfa": 0.088,
+   "zbase": -0.325
+  },
+  "p": {
+   "Intercept": 1.0,
+   "zfa": 0.8455,
+   "zbase": 0.4845
+  }
+ }
+}

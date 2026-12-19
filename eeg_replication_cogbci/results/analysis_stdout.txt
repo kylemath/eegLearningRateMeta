@@ -1,0 +1,84 @@
+subjects with slope: 29  with EC predictor: 29  included: 29
+PRIMARY {'analysis': 'PRIMARY frontal alpha (S1 RS_Beg_EC, CAR, 8-12) vs MATB composite slope (Med+Diff), sessions 1-3', 'n': 29, 'r': np.float64(0.0152), 'p': np.float64(0.9376), 'ci_lo': np.float64(-0.3352), 'ci_hi': np.float64(0.3741), 'rho': np.float64(0.202), 'p_rho': np.float64(0.2933)}
+                                                                                            analysis   n      r      p  ci_lo  ci_hi    rho  p_rho
+0   PRIMARY frontal alpha (S1 RS_Beg_EC, CAR, 8-12) vs MATB composite slope (Med+Diff), sessions 1-3  29  0.015  0.938 -0.335  0.374  0.202  0.293
+1                                                                  EXPL EC frontal alpha713 vs slope  29  0.023  0.908 -0.330  0.383  0.197  0.307
+2                                                                     EXPL EC frontal delta vs slope  29  0.248  0.194 -0.140  0.591  0.301  0.113
+3                                                                   EXPL EC posterior alpha vs slope  29  0.040  0.835 -0.312  0.416  0.202  0.294
+4                                                                EXPL EC posterior alpha713 vs slope  29  0.047  0.808 -0.310  0.445  0.206  0.283
+5                                                                   EXPL EC posterior delta vs slope  29  0.264  0.167 -0.115  0.608  0.354  0.060
+6                                                                          EXPL EC mu alpha vs slope  29 -0.077  0.693 -0.405  0.272  0.009  0.962
+7                                                                       EXPL EC mu alpha713 vs slope  29 -0.067  0.731 -0.396  0.274  0.025  0.899
+8                                                                          EXPL EC mu delta vs slope  29  0.307  0.105 -0.037  0.635  0.413  0.026
+9                                                                          EXPL EC Fz alpha vs slope  29  0.037  0.850 -0.320  0.408  0.220  0.252
+10                                                                      EXPL EC Fz alpha713 vs slope  29  0.042  0.828 -0.323  0.405  0.222  0.248
+11                                                                         EXPL EC Fz delta vs slope  29  0.119  0.538 -0.167  0.502  0.240  0.210
+12                                            EXPL EC frontal RELATIVE alpha (8-12/1-40 Hz) vs slope  29 -0.109  0.572 -0.455  0.233 -0.030  0.877
+13                                           EXPL frontal alpha, source=EO rest (RS_Beg_EO) vs slope  27 -0.157  0.433 -0.455  0.157 -0.107  0.595
+14                                           EXPL frontal delta, source=EO rest (RS_Beg_EO) vs slope  27  0.173  0.388 -0.139  0.474  0.187  0.352
+15                                         EXPL posterior alpha, source=EO rest (RS_Beg_EO) vs slope  29 -0.006  0.976 -0.350  0.372  0.079  0.682
+16                                         EXPL frontal alpha, source=EC rest raw reference vs slope  29 -0.090  0.643 -0.400  0.255  0.032  0.871
+17                                         EXPL frontal delta, source=EC rest raw reference vs slope  29  0.362  0.053 -0.067  0.694  0.327  0.083
+18                                       EXPL posterior alpha, source=EC rest raw reference vs slope  29  0.030  0.876 -0.326  0.389  0.226  0.239
+19                             EXPL frontal alpha, source=EC rest, no bad-channel exclusion vs slope  29  0.017  0.931 -0.325  0.373  0.202  0.293
+20                             EXPL frontal delta, source=EC rest, no bad-channel exclusion vs slope  29  0.287  0.132 -0.115  0.637  0.296  0.119
+21                           EXPL posterior alpha, source=EC rest, no bad-channel exclusion vs slope  29  0.039  0.841 -0.315  0.417  0.196  0.309
+22                             EXPL frontal alpha, source=EO rest, no bad-channel exclusion vs slope  29 -0.170  0.377 -0.459  0.116 -0.122  0.529
+23                             EXPL frontal delta, source=EO rest, no bad-channel exclusion vs slope  29  0.115  0.553 -0.186  0.397  0.110  0.570
+24                           EXPL posterior alpha, source=EO rest, no bad-channel exclusion vs slope  29 -0.017  0.929 -0.354  0.362  0.072  0.709
+25                                            EXPL frontal alpha, source=MATB task Med+Diff vs slope  29 -0.077  0.693 -0.384  0.247  0.024  0.901
+26                                            EXPL frontal delta, source=MATB task Med+Diff vs slope  29  0.066  0.732 -0.259  0.377  0.173  0.370
+27                                          EXPL posterior alpha, source=MATB task Med+Diff vs slope  29  0.193  0.316 -0.104  0.531  0.390  0.037
+28                                                EXPL frontal alpha, source=MATB task Easy vs slope  29 -0.220  0.250 -0.499  0.091 -0.153  0.427
+29                                                EXPL frontal delta, source=MATB task Easy vs slope  29  0.124  0.521 -0.199  0.439  0.214  0.265
+30                                              EXPL posterior alpha, source=MATB task Easy vs slope  29  0.010  0.959 -0.279  0.350  0.094  0.627
+31                                                 EXPL frontal alpha, source=MATB task Med vs slope  29 -0.082  0.674 -0.390  0.228 -0.019  0.921
+32                                                 EXPL frontal delta, source=MATB task Med vs slope  29  0.033  0.865 -0.290  0.345  0.167  0.388
+33                                               EXPL posterior alpha, source=MATB task Med vs slope  29  0.193  0.316 -0.107  0.503  0.368  0.050
+34                                                EXPL frontal alpha, source=MATB task Diff vs slope  29 -0.091  0.639 -0.411  0.221 -0.039  0.841
+35                                                EXPL frontal delta, source=MATB task Diff vs slope  29  0.100  0.606 -0.225  0.394  0.227  0.236
+36                                              EXPL posterior alpha, source=MATB task Diff vs slope  29  0.189  0.327 -0.107  0.526  0.386  0.038
+37                                          EXPL frontal alpha, source=MATB task all levels vs slope  29 -0.128  0.510 -0.441  0.181 -0.074  0.703
+38                                          EXPL frontal delta, source=MATB task all levels vs slope  29  0.093  0.631 -0.219  0.387  0.185  0.336
+39                                        EXPL posterior alpha, source=MATB task all levels vs slope  29  0.129  0.505 -0.164  0.450  0.304  0.109
+40                                                EXPL frontal alpha vs logslope (primary composite)  29  0.014  0.942 -0.311  0.353  0.186  0.333
+41                                                    EXPL frontal alpha vs diff (primary composite)  29  0.015  0.938 -0.341  0.370  0.202  0.293
+42                                                    EXPL frontal alpha vs gain (primary composite)  29  0.011  0.955 -0.292  0.323  0.087  0.653
+43                                               EXPL frontal alpha vs slope of all-levels composite  29 -0.095  0.623 -0.419  0.253  0.056  0.771
+44                                          EXPL frontal alpha (EO) vs slope of all-levels composite  27 -0.201  0.316 -0.536  0.140 -0.146  0.468
+45                               EXPL frontal alpha (task Med+Diff) vs slope of all-levels composite  29 -0.056  0.771 -0.374  0.252  0.054  0.781
+46                                                     EXPL frontal alpha vs slope of Easy composite  29 -0.268  0.160 -0.557  0.060 -0.242  0.205
+47                                                      EXPL frontal alpha vs slope of Med composite  29  0.040  0.837 -0.369  0.352  0.083  0.670
+48                                                     EXPL frontal alpha vs slope of Diff composite  29 -0.019  0.922 -0.346  0.339  0.086  0.657
+49                                EXPL frontal alpha vs slope of order-adjusted composite (Med+Diff)  29  0.034  0.860 -0.317  0.401  0.211  0.272
+50                           EXPL frontal alpha (EO) vs slope of order-adjusted composite (Med+Diff)  27 -0.114  0.572 -0.433  0.214 -0.043  0.831
+51                EXPL frontal alpha (task Med+Diff) vs slope of order-adjusted composite (Med+Diff)  29 -0.085  0.661 -0.423  0.238  0.019  0.922
+52                                       EXPL frontal alpha vs slope of component track (Med+Diff z)  29  0.092  0.634 -0.263  0.347  0.045  0.817
+53                                  EXPL frontal alpha (EO) vs slope of component track (Med+Diff z)  27 -0.014  0.945 -0.313  0.270 -0.056  0.782
+54                       EXPL frontal alpha (task Med+Diff) vs slope of component track (Med+Diff z)  29  0.068  0.726 -0.237  0.338  0.049  0.802
+55                                     EXPL frontal alpha vs slope of component sys_acc (Med+Diff z)  29 -0.255  0.182 -0.497  0.002 -0.303  0.110
+56                                EXPL frontal alpha (EO) vs slope of component sys_acc (Med+Diff z)  27 -0.192  0.338 -0.448  0.033 -0.380  0.051
+57                     EXPL frontal alpha (task Med+Diff) vs slope of component sys_acc (Med+Diff z)  29  0.162  0.400 -0.145  0.460  0.200  0.297
+58                                      EXPL frontal alpha vs slope of component sys_rt (Med+Diff z)  29 -0.171  0.375 -0.522  0.270 -0.048  0.806
+59                                 EXPL frontal alpha (EO) vs slope of component sys_rt (Med+Diff z)  27 -0.280  0.157 -0.617  0.146 -0.227  0.255
+60                      EXPL frontal alpha (task Med+Diff) vs slope of component sys_rt (Med+Diff z)  29 -0.279  0.142 -0.525  0.024 -0.229  0.233
+61                                      EXPL frontal alpha vs slope of component resman (Med+Diff z)  29  0.280  0.141 -0.024  0.503  0.200  0.298
+62                                 EXPL frontal alpha (EO) vs slope of component resman (Med+Diff z)  27  0.154  0.443 -0.135  0.404  0.149  0.458
+63                      EXPL frontal alpha (task Med+Diff) vs slope of component resman (Med+Diff z)  29 -0.080  0.681 -0.390  0.320  0.028  0.886
+64                                    EXPL frontal alpha vs slope of component comm_acc (Med+Diff z)  29  0.019  0.923 -0.336  0.381  0.091  0.641
+65                               EXPL frontal alpha (EO) vs slope of component comm_acc (Med+Diff z)  27 -0.066  0.745 -0.396  0.246 -0.110  0.586
+66                    EXPL frontal alpha (task Med+Diff) vs slope of component comm_acc (Med+Diff z)  29 -0.013  0.947 -0.325  0.273 -0.106  0.584
+67                                            SENS frontal alpha vs composite slope on days since S1  29 -0.091  0.638 -0.438  0.277  0.064  0.742
+68                                                       SENS primary excluding sub-29 (S3 at 193 d)  28 -0.009  0.965 -0.364  0.366  0.177  0.368
+69                                                                  baseline composite (S1) vs slope  29 -0.815  0.000 -0.913 -0.688 -0.725  0.000
+70                                                          frontal alpha vs baseline composite (S1)  29 -0.101  0.604 -0.393  0.243 -0.132  0.496
+71                                                            frontal alpha vs mean composite (S1-3)  29 -0.139  0.471 -0.443  0.237 -0.119  0.538
+alpha {'n': 29, 'r2': np.float64(0.0002315775031884737), 'beta': {'const': 0.0, 'frontal_alpha': 0.015}, 'p': {'const': 1.0, 'frontal_alpha': 0.9376}, 'ci': {'const': [-0.388, 0.388], 'frontal_alpha': [-0.38, 0.41]}}
+alpha+base {'n': 29, 'r2': np.float64(0.6694482094474521), 'beta': {'const': 0.0, 'frontal_alpha': -0.067, 'base': -0.822}, 'p': {'const': 1.0, 'frontal_alpha': 0.5569, 'base': 0.0}, 'ci': {'const': [-0.228, 0.228], 'frontal_alpha': [-0.3, 0.166], 'base': [-1.055, -0.589]}}
+alpha+base+order+montage {'n': 29, 'r2': np.float64(0.6873844806733465), 'beta': {'const': 0.0, 'frontal_alpha': -0.097, 'base': -0.806, 'order_pos': 0.109, 'order_pos_change': 0.009, 'no_cz': 0.132}, 'p': {'const': 1.0, 'frontal_alpha': 0.4306, 'base': 0.0, 'order_pos': 0.4197, 'order_pos_change': 0.9416, 'no_cz': 0.3237}, 'ci': {'const': [-0.237, 0.237], 'frontal_alpha': [-0.346, 0.153], 'base': [-1.059, -0.554], 'order_pos': [-0.165, 0.382], 'order_pos_change': [-0.252, 0.27], 'no_cz': [-0.138, 0.401]}}
+delta+base {'n': 29, 'r2': np.float64(0.6714067840512337), 'beta': {'const': 0.0, 'frontal_delta': 0.082, 'base': -0.798}, 'p': {'const': 1.0, 'frontal_delta': 0.481, 'base': 0.0}, 'ci': {'const': [-0.227, 0.227], 'frontal_delta': [-0.154, 0.318], 'base': [-1.035, -0.562]}}
+EO alpha+base {'n': 27, 'r2': np.float64(0.6717199367854243), 'beta': {'const': 0.0, 'frontal_alpha_eo': -0.094, 'base': -0.807}, 'p': {'const': 1.0, 'frontal_alpha_eo': 0.4293, 'base': 0.0}, 'ci': {'const': [-0.237, 0.237], 'frontal_alpha_eo': [-0.336, 0.148], 'base': [-1.049, -0.565]}}
+task alpha+base {'n': 29, 'r2': np.float64(0.6793839074412165), 'beta': {'const': 0.0, 'frontal_alpha_task': -0.12, 'base': -0.822}, 'p': {'const': 1.0, 'frontal_alpha_task': 0.2892, 'base': 0.0}, 'ci': {'const': [-0.224, 0.224], 'frontal_alpha_task': [-0.349, 0.108], 'base': [-1.05, -0.593]}}
+alpha max|r| 0.205 min q 0.996 min p_maxperm 0.857
+delta max|r| 0.587 min q 0.22 min p_maxperm 0.0184
+slope mean/sd 0.3845193122199109 0.24575221449442108 n 29

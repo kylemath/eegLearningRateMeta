@@ -1,0 +1,71 @@
+check lr_log vs round-1 slope_log, max abs diff = 1.0658141036401503e-14
+n subjects with EEG + behaviour: 25 ; lr_log available: 25
+FOOOF median R2 0.951
+                                                     analysis   n  partial_r  partial_p  partial_lo  partial_hi      r      p   r_lo   r_hi    rho  p_rho
+0    PRIMARY all-channel 7-12 Hz, pre-cue, linked TP7/TP8 ref  25      0.030      0.890      -0.406       0.467  0.039  0.852 -0.376  0.438 -0.047  0.824
+1                                    pre-cue, TP7/TP8 ref, F3  24      0.168      0.444      -0.395       0.625  0.187  0.381 -0.316  0.598  0.104  0.628
+2                               pre-cue, TP7/TP8 ref, frontal  25      0.218      0.307      -0.351       0.627  0.224  0.281 -0.279  0.602  0.104  0.621
+3                 EXPL whole-run continuous, TP7/TP8 ref, all  25      0.202      0.344      -0.173       0.522  0.209  0.317 -0.102  0.504  0.128  0.541
+4                  EXPL whole-run continuous, TP7/TP8 ref, F3  24      0.320      0.137      -0.088       0.622  0.322  0.125 -0.024  0.607  0.301  0.153
+5             EXPL whole-run continuous, TP7/TP8 ref, frontal  24      0.358      0.093      -0.054       0.674  0.359  0.085  0.003  0.665  0.295  0.162
+6                     EXPL whole-run continuous, CAR ref, all  25      0.149      0.487      -0.204       0.482  0.160  0.445 -0.138  0.472  0.177  0.398
+7                      EXPL whole-run continuous, CAR ref, F3  25      0.249      0.241      -0.110       0.554  0.251  0.226 -0.054  0.550  0.263  0.204
+8                 EXPL whole-run continuous, CAR ref, frontal  25      0.239      0.262      -0.130       0.575  0.243  0.242 -0.066  0.560  0.239  0.249
+9       EXPL whole-run continuous, literal (M1+M2)/2 ref, all  25     -0.042      0.846      -0.470       0.344 -0.046  0.826 -0.460  0.324 -0.030  0.887
+10       EXPL whole-run continuous, literal (M1+M2)/2 ref, F3  20      0.062      0.800      -0.390       0.448  0.034  0.888 -0.405  0.417 -0.027  0.910
+11  EXPL whole-run continuous, literal (M1+M2)/2 ref, frontal  23      0.032      0.887      -0.403       0.396  0.020  0.928 -0.407  0.380 -0.050  0.819
+12                                 EXPL pre-cue, CAR ref, all  25      0.017      0.936      -0.412       0.452  0.029  0.892 -0.381  0.432 -0.066  0.753
+13                                  EXPL pre-cue, CAR ref, F3  25      0.088      0.683      -0.380       0.535  0.103  0.625 -0.324  0.500  0.002  0.994
+14                             EXPL pre-cue, CAR ref, frontal  25      0.152      0.478      -0.352       0.581  0.163  0.437 -0.305  0.551  0.065  0.759
+15                   EXPL pre-cue, literal (M1+M2)/2 ref, all  25     -0.081      0.708      -0.457       0.311 -0.082  0.698 -0.445  0.298 -0.038  0.855
+16                    EXPL pre-cue, literal (M1+M2)/2 ref, F3  22     -0.013      0.955      -0.416       0.408 -0.015  0.948 -0.401  0.385 -0.023  0.919
+17               EXPL pre-cue, literal (M1+M2)/2 ref, frontal  23     -0.006      0.978      -0.391       0.361 -0.006  0.977 -0.376  0.355 -0.043  0.844
+18                 SENS primary predictor vs linear-day slope  25      0.034      0.873      -0.349       0.463  0.046  0.828 -0.298  0.434  0.046  0.827
+19               SENS whole-run predictor vs linear-day slope  25      0.178      0.404      -0.196       0.536  0.188  0.369 -0.110  0.518  0.179  0.391
+20                        DESC primary predictor vs init_perf  25        NaN        NaN         NaN         NaN  0.167  0.425    NaN    NaN    NaN    NaN
+21                                   DESC init_perf vs lr_log  25        NaN        NaN         NaN         NaN  0.059  0.779    NaN    NaN    NaN    NaN
+22            DESC pre-cue vs whole-run all-ch alpha (TP ref)  25        NaN        NaN         NaN         NaN  0.810  0.000    NaN    NaN    NaN    NaN
+23                   EXPL FOOOF offset, all (pre-cue, TP ref)  25      0.441      0.031       0.107       0.700  0.435  0.030  0.106  0.668  0.368  0.071
+24                    EXPL FOOOF offset, F3 (pre-cue, TP ref)  24      0.201      0.357      -0.398       0.609  0.219  0.303 -0.338  0.607  0.101  0.639
+25                 EXPL FOOOF exponent, all (pre-cue, TP ref)  25      0.381      0.066       0.071       0.661  0.376  0.064  0.081  0.623  0.372  0.067
+26                  EXPL FOOOF exponent, F3 (pre-cue, TP ref)  24      0.201      0.359      -0.291       0.561  0.219  0.304 -0.224  0.554  0.184  0.389
+27                     EXPL FOOOF ap10, all (pre-cue, TP ref)  25      0.017      0.936      -0.353       0.357  0.005  0.980 -0.353  0.320 -0.008  0.968
+28                      EXPL FOOOF ap10, F3 (pre-cue, TP ref)  24      0.066      0.765      -0.413       0.509  0.073  0.735 -0.399  0.505  0.090  0.677
+29                EXPL FOOOF per_alpha, all (pre-cue, TP ref)  25     -0.019      0.929      -0.392       0.371 -0.002  0.994 -0.334  0.339 -0.048  0.821
+30                 EXPL FOOOF per_alpha, F3 (pre-cue, TP ref)  24      0.043      0.844      -0.360       0.496  0.065  0.763 -0.311  0.460  0.020  0.926
+chanmap: r range -0.25 0.51 min q 1.0 | partial range -0.25 0.56 min q 0.995
+      subject  lr_log  init_perf  alpha_all_mastoid  alpha_all_car  alpha_all_m1m2                  reference_used
+0   Subject01   0.894     95.708              0.971          0.838           1.319  linked TP7/TP8 (M1/M2 invalid)
+1   Subject02  -6.591     64.507              0.466          0.359           1.188  linked TP7/TP8 (M1/M2 invalid)
+2   Subject03  13.890     81.042              0.051         -0.062           1.170  linked TP7/TP8 (M1/M2 invalid)
+3   Subject04  -8.437     83.673              0.400          0.190           1.212  linked TP7/TP8 (M1/M2 invalid)
+4   Subject05   8.617     75.548             -0.065         -0.223           1.515  linked TP7/TP8 (M1/M2 invalid)
+5   Subject06  -4.621     81.439              0.333          0.281           1.273  linked TP7/TP8 (M1/M2 invalid)
+6   Subject07  -2.404     72.695              0.233          0.045           1.414  linked TP7/TP8 (M1/M2 invalid)
+7   Subject08  -0.485     69.064              0.217          0.051           1.366  linked TP7/TP8 (M1/M2 invalid)
+8   Subject09  14.835     75.821              0.026         -0.092          -0.014  linked TP7/TP8 (M1/M2 invalid)
+9   Subject10   8.178     62.866              0.141         -0.005           3.375  linked TP7/TP8 (M1/M2 invalid)
+10  Subject11   3.543     82.553              0.183          0.025           0.699  linked TP7/TP8 (M1/M2 invalid)
+11  Subject12  -2.793     73.644              0.235          0.033           0.889  linked TP7/TP8 (M1/M2 invalid)
+12  Subject13  -5.468     57.459              0.430          0.291           2.559  linked TP7/TP8 (M1/M2 invalid)
+13  Subject14   3.082     61.100              0.349          0.211           0.251  linked TP7/TP8 (M1/M2 invalid)
+14  Subject15   5.442     77.297              0.335          0.201           0.998  linked TP7/TP8 (M1/M2 invalid)
+15  Subject16   7.905     78.147              0.560          0.396           1.011  linked TP7/TP8 (M1/M2 invalid)
+16  Subject17  -3.954     60.589             -0.024         -0.159          -0.135  linked TP7/TP8 (M1/M2 invalid)
+17  Subject18  11.477     75.360              0.186          0.019           0.022  linked TP7/TP8 (M1/M2 invalid)
+18  Subject19  -1.452     75.984             -0.189         -0.363          -0.265  linked TP7/TP8 (M1/M2 invalid)
+19  Subject20   0.463     80.272              0.048         -0.080          -0.022  linked TP7/TP8 (M1/M2 invalid)
+20  Subject21  -3.461     86.522             -0.116         -0.207          -0.096  linked TP7/TP8 (M1/M2 invalid)
+21  Subject22  19.262     72.863              0.600          0.461           0.393  linked TP7/TP8 (M1/M2 invalid)
+22  Subject23   0.077     62.683              0.085         -0.028           0.062  linked TP7/TP8 (M1/M2 invalid)
+23  Subject24  -4.697     69.882             -0.032         -0.146          -0.053  linked TP7/TP8 (M1/M2 invalid)
+24  Subject25  -2.592     89.462              0.157          0.135           2.656  linked TP7/TP8 (M1/M2 invalid)
+       diag_r_M1_TP7  diag_r_M2_TP8  diag_r_M1_M2  diag_r_TP7_TP8  diag_maxr_M1  diag_maxr_M2  diag_sd_M1  diag_sd_M2  diag_sd_TP7  diag_sd_TP8  diag_sd_med  m1_flag_runs  m2_flag_runs  tp7_flag_runs  tp8_flag_runs
+count          25.00          25.00         25.00           25.00         25.00         25.00       25.00       25.00        25.00        25.00        25.00         25.00         25.00           25.0           25.0
+mean            0.02           0.01          0.31            0.42          0.10          0.12      212.66       88.86        34.15        32.98        31.75         11.36          9.96            0.0            0.0
+std             0.06           0.05          0.34            0.16          0.06          0.06      323.75      147.37       113.34       113.83       113.86          7.86          8.24            0.0            0.0
+min            -0.25          -0.16         -0.01            0.17          0.06          0.05        0.44        0.45         5.51         5.63         5.86          0.00          0.00            0.0            0.0
+25%             0.00           0.00          0.01            0.33          0.07          0.07        0.44        0.47         8.90         8.23         8.02          3.00          1.00            0.0            0.0
+50%             0.02           0.01          0.04            0.42          0.08          0.10      153.90        0.47        10.47         9.51         9.13         17.00         13.00            0.0            0.0
+75%             0.04           0.03          0.68            0.48          0.11          0.17      258.77      164.87        13.14        10.92         9.84         18.00         18.00            0.0            0.0
+max             0.10           0.15          0.69            1.00          0.27          0.23     1424.49      470.31       577.78       579.03       578.21         18.00         18.00            0.0            0.0

@@ -1,0 +1,7 @@
+data/
+*.mat
+feats/
+extract*.log
+README.pdf
+venv/
+paper.html

@@ -1,0 +1,5 @@
+data/
+feats/
+*.zip
+*.mat
+*.log

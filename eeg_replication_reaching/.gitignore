@@ -1,0 +1,5 @@
+data/
+feats/
+feats_old/
+*.mat
+*.deflate*

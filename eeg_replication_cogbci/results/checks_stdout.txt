@@ -1,0 +1,33 @@
+RS_Beg_EC S1 frontal alpha split-half (odd/even 2-s epochs) n=29 r=0.98 SB=0.99
+RS_Beg_EO S1 frontal alpha split-half (odd/even 2-s epochs) n=29 r=0.97 SB=0.98
+EC frontal alpha test-retest S1-S2: n=29 r=0.91
+EC frontal alpha test-retest S1-S3: n=29 r=0.95
+EC frontal alpha test-retest S2-S3: n=29 r=0.94
+EC rest vs MATB-task frontal alpha (S1) r=0.52
+EC vs EO frontal alpha r=0.71
+mean log alpha frontal 0.45 posterior 0.90; frontal-posterior r=0.91
+epochs kept (EC S1): min 27 median 30; bad channels mean 0.90
+slope parallel-forms reliability (Med vs Diff level slopes) n=29 r=0.50, SB (for Med+Diff mean)=0.67
+Easy vs Diff slope r=0.40; Easy vs Med r=0.41
+S1: Med vs Diff composite r=0.69
+S2: Med vs Diff composite r=0.70
+S3: Med vs Diff composite r=0.66
+composite stability: S1-S2 r=0.74 S2-S3 r=0.82 S1-S3 r=0.67
+group composite by session:
+          primary  all_levels  lvl_Easy  lvl_Med  lvl_Diff  cmp_track  cmp_sys_acc  cmp_sys_rt  cmp_resman  cmp_comm_acc
+session                                                                                                                
+1         -0.436      -0.380    -0.268   -0.406    -0.466     -0.461       -0.343      -0.508      -0.484        -0.363
+2          0.103       0.084     0.046    0.105     0.102      0.093       -0.014       0.124       0.184         0.155
+3          0.333       0.296     0.222    0.301     0.364      0.368        0.357       0.384       0.300         0.208
+mean slope 0.385 (SD 0.246), t=8.43 p=3.7e-09, n=29
+order effects on run composite: pos b=-0.003 p=0.851; n_prev_matb b=0.030 p=0.524; session2 b=0.464 session3 b=0.676
+MATB level orders (E/M/D) across 87 sessions: {'EMD': 18, 'EDM': 16, 'MED': 15, 'MDE': 15, 'DME': 12, 'DEM': 11}
+mean position by session:
+          pos_MATB_Easy  pos_MATB_Med  pos_MATB_Diff
+session                                            
+1                 4.21          4.97           4.93
+2                 4.83          4.38           4.83
+3                 4.34          4.59           5.14
+power (two-sided .05) for r=0.5 at n=29: 0.80
+power (two-sided .05) for r=0.3 at n=29: 0.35
+MDE r (80% power, n=29): 0.50

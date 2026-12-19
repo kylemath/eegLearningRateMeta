@@ -1,0 +1,36 @@
+== dataset verification ==
+rest files 37 duration s min/median/max 300.56 301.52 343.24
+session files 71 trials per session {300: 71} runs per session {12: 71}
+sessions per subject {'12': 34, '1': 2, '2': 1}
+task order per session (run_in_sess -> task) consistent: {1: {'LR'}, 2: {'LR'}, 3: {'LR'}, 4: {'UD'}, 5: {'UD'}, 6: {'UD'}, 7: {'LR'}, 8: {'LR'}, 9: {'LR'}, 10: {'UD'}, 11: {'UD'}, 12: {'UD'}}
+invalid-trial rate overall 17.5%; runs with <5 valid trials: 0 of 852
+groups (all 37): {'CM': 15, 'MC': 12, 'MM': 10}  primary sample: {'CM': 13, 'MM': 10, 'MC': 10}
+interval days primary: median 7 range 2-28
+S06 session-2 vs session-1 mean PVC (flagged unreliable): {1: 76.6, 2: 59.3}
+== reliability ==
+slope split-half (odd/even runs) n=33 r=0.69, Spearman-Brown=0.81
+rest_car frontal alpha split-half r=0.993, SB=0.997
+iti_car frontal alpha split-half r=0.993, SB=0.997
+rest: mean frontal log alpha 0.05, posterior 0.16, paired t posterior>frontal p=1.5e-05, frontal-posterior r=0.92
+ITI: mean frontal log alpha 0.06, posterior 0.22, paired t posterior>frontal p=4.1e-08, frontal-posterior r=0.89
+mean bad channels rest/ITI 1.606060606060606 3.212121212121212 mean epochs/trials kept 147.06060606060606 295.6666666666667
+== power == n=33: power for r=0.5: 0.85
+== power == n=33: power for r=0.3: 0.40
+MDE r (80% power, n=33): 0.47
+== learning ==
+slope: mean 0.374 sd 0.679 t-test vs 0 p=0.00336
+slope_LR: mean 0.216 sd 0.887 t-test vs 0 p=0.172
+slope_UD: mean 0.533 sd 0.901 t-test vs 0 p=0.00184
+slope_s1: mean 0.191 sd 1.394 t-test vs 0 p=0.438
+gain_s2_s1: mean 4.815 sd 8.852 t-test vs 0 p=0.00377
+slope_within_sa: mean 0.274 sd 0.947 t-test vs 0 p=0.107
+sess_effect_sa: mean 4.815 sd 8.852 t-test vs 0 p=0.00377
+mean PVC by session x part x task:
+ task         LR    UD
+sess part            
+1    1     75.4  65.5
+     2     75.2  68.1
+2    1     77.2  72.9
+     2     78.9  74.3
+slope by group: {'mean': {'CM': 0.473, 'MC': 0.385, 'MM': 0.235}, 'std': {'CM': 0.712, 'MC': 0.617, 'MM': 0.738}, 'count': {'CM': 13, 'MC': 10, 'MM': 10}}
+ANOVA slope ~ group p=0.719

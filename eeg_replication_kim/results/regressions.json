@@ -1,0 +1,411 @@
+{
+ "alpha": {
+  "y": "slope",
+  "n": 33,
+  "r2": 0.027316702989216624,
+  "beta": {
+   "const": 0.0,
+   "frontal_alpha": 0.165
+  },
+  "p": {
+   "const": 1.0,
+   "frontal_alpha": 0.358
+  },
+  "ci": {
+   "const": [
+    -0.356,
+    0.356
+   ],
+   "frontal_alpha": [
+    -0.196,
+    0.527
+   ]
+  }
+ },
+ "alpha+base": {
+  "y": "slope",
+  "n": 33,
+  "r2": 0.23397680631710593,
+  "beta": {
+   "const": 0.0,
+   "frontal_alpha": 0.23,
+   "base": -0.459
+  },
+  "p": {
+   "const": 1.0,
+   "frontal_alpha": 0.1645,
+   "base": 0.0079
+  },
+  "ci": {
+   "const": [
+    -0.321,
+    0.321
+   ],
+   "frontal_alpha": [
+    -0.1,
+    0.56
+   ],
+   "base": [
+    -0.789,
+    -0.13
+   ]
+  }
+ },
+ "alpha+base+group3": {
+  "y": "slope",
+  "n": 33,
+  "r2": 0.269096811974431,
+  "beta": {
+   "const": 0.142,
+   "frontal_alpha": 0.271,
+   "base": -0.462,
+   "group_MC": -0.041,
+   "group_MM": -0.427
+  },
+  "p": {
+   "const": 0.5809,
+   "frontal_alpha": 0.1176,
+   "base": 0.0086,
+   "group_MC": 0.9166,
+   "group_MM": 0.2828
+  },
+  "ci": {
+   "const": [
+    -0.378,
+    0.662
+   ],
+   "frontal_alpha": [
+    -0.073,
+    0.615
+   ],
+   "base": [
+    -0.797,
+    -0.127
+   ],
+   "group_MC": [
+    -0.831,
+    0.75
+   ],
+   "group_MM": [
+    -1.226,
+    0.372
+   ]
+  }
+ },
+ "alpha+base+s1med": {
+  "y": "slope",
+  "n": 33,
+  "r2": 0.24701613360650887,
+  "beta": {
+   "const": 0.0,
+   "frontal_alpha": 0.236,
+   "base": -0.456,
+   "s1_meditation": -0.114
+  },
+  "p": {
+   "const": 1.0,
+   "frontal_alpha": 0.159,
+   "base": 0.009,
+   "s1_meditation": 0.4842
+  },
+  "ci": {
+   "const": [
+    -0.325,
+    0.325
+   ],
+   "frontal_alpha": [
+    -0.098,
+    0.569
+   ],
+   "base": [
+    -0.789,
+    -0.123
+   ],
+   "s1_meditation": [
+    -0.445,
+    0.216
+   ]
+  }
+ },
+ "ITIalpha+base+group3": {
+  "y": "slope",
+  "n": 33,
+  "r2": 0.3369682509424965,
+  "beta": {
+   "const": 0.121,
+   "frontal_alpha_iti": 0.381,
+   "base": -0.417,
+   "group_MC": 0.04,
+   "group_MM": -0.437
+  },
+  "p": {
+   "const": 0.6217,
+   "frontal_alpha_iti": 0.0235,
+   "base": 0.0114,
+   "group_MC": 0.9155,
+   "group_MM": 0.2464
+  },
+  "ci": {
+   "const": [
+    -0.374,
+    0.615
+   ],
+   "frontal_alpha_iti": [
+    0.055,
+    0.708
+   ],
+   "base": [
+    -0.733,
+    -0.102
+   ],
+   "group_MC": [
+    -0.719,
+    0.799
+   ],
+   "group_MM": [
+    -1.194,
+    0.319
+   ]
+  }
+ },
+ "delta+base+group3": {
+  "y": "slope",
+  "n": 33,
+  "r2": 0.2695210283831341,
+  "beta": {
+   "const": 0.125,
+   "frontal_delta": 0.277,
+   "base": -0.342,
+   "group_MC": -0.04,
+   "group_MM": -0.374
+  },
+  "p": {
+   "const": 0.625,
+   "frontal_delta": 0.1164,
+   "base": 0.0529,
+   "group_MC": 0.9188,
+   "group_MM": 0.3408
+  },
+  "ci": {
+   "const": [
+    -0.394,
+    0.645
+   ],
+   "frontal_delta": [
+    -0.073,
+    0.628
+   ],
+   "base": [
+    -0.689,
+    0.005
+   ],
+   "group_MC": [
+    -0.83,
+    0.751
+   ],
+   "group_MM": [
+    -1.164,
+    0.416
+   ]
+  }
+ },
+ "ITIdelta+base+group3": {
+  "y": "slope",
+  "n": 33,
+  "r2": 0.32870320353208793,
+  "beta": {
+   "const": -0.002,
+   "frontal_delta_iti": 0.373,
+   "base": -0.437,
+   "group_MC": 0.146,
+   "group_MM": -0.139
+  },
+  "p": {
+   "const": 0.9932,
+   "frontal_delta_iti": 0.0286,
+   "base": 0.0088,
+   "group_MC": 0.7056,
+   "group_MM": 0.7151
+  },
+  "ci": {
+   "const": [
+    -0.513,
+    0.508
+   ],
+   "frontal_delta_iti": [
+    0.042,
+    0.704
+   ],
+   "base": [
+    -0.754,
+    -0.119
+   ],
+   "group_MC": [
+    -0.638,
+    0.93
+   ],
+   "group_MM": [
+    -0.911,
+    0.633
+   ]
+  }
+ },
+ "LR: alpha+baseLR+group3": {
+  "y": "slope_LR",
+  "n": 33,
+  "r2": 0.338792279936994,
+  "beta": {
+   "const": 0.292,
+   "frontal_alpha": 0.086,
+   "base_LR": -0.513,
+   "group_MC": -0.182,
+   "group_MM": -0.783
+  },
+  "p": {
+   "const": 0.2362,
+   "frontal_alpha": 0.6018,
+   "base_LR": 0.0033,
+   "group_MC": 0.6264,
+   "group_MM": 0.0443
+  },
+  "ci": {
+   "const": [
+    -0.202,
+    0.787
+   ],
+   "frontal_alpha": [
+    -0.248,
+    0.42
+   ],
+   "base_LR": [
+    -0.84,
+    -0.186
+   ],
+   "group_MC": [
+    -0.938,
+    0.574
+   ],
+   "group_MM": [
+    -1.544,
+    -0.021
+   ]
+  }
+ },
+ "UD: alpha+baseUD+group3": {
+  "y": "slope_UD",
+  "n": 33,
+  "r2": 0.3214015732279698,
+  "beta": {
+   "const": -0.079,
+   "frontal_alpha": 0.35,
+   "base_UD": -0.451,
+   "group_MC": 0.142,
+   "group_MM": 0.12
+  },
+  "p": {
+   "const": 0.7478,
+   "frontal_alpha": 0.037,
+   "base_UD": 0.0074,
+   "group_MC": 0.706,
+   "group_MM": 0.7516
+  },
+  "ci": {
+   "const": [
+    -0.58,
+    0.421
+   ],
+   "frontal_alpha": [
+    0.023,
+    0.678
+   ],
+   "base_UD": [
+    -0.772,
+    -0.131
+   ],
+   "group_MC": [
+    -0.62,
+    0.903
+   ],
+   "group_MM": [
+    -0.651,
+    0.892
+   ]
+  }
+ },
+ "gain: alpha+base+group3": {
+  "y": "gain_s2_s1",
+  "n": 33,
+  "r2": 0.24694520544458143,
+  "beta": {
+   "const": 0.246,
+   "frontal_alpha": 0.233,
+   "base": -0.418,
+   "group_MC": -0.233,
+   "group_MM": -0.578
+  },
+  "p": {
+   "const": 0.348,
+   "frontal_alpha": 0.1816,
+   "base": 0.0176,
+   "group_MC": 0.5566,
+   "group_MM": 0.1552
+  },
+  "ci": {
+   "const": [
+    -0.282,
+    0.774
+   ],
+   "frontal_alpha": [
+    -0.116,
+    0.582
+   ],
+   "base": [
+    -0.758,
+    -0.079
+   ],
+   "group_MC": [
+    -1.036,
+    0.569
+   ],
+   "group_MM": [
+    -1.389,
+    0.233
+   ]
+  }
+ },
+ "slope_s1: alpha+base+s1med": {
+  "y": "slope_s1",
+  "n": 33,
+  "r2": 0.1804933380461763,
+  "beta": {
+   "const": 0.0,
+   "frontal_alpha": 0.139,
+   "base": -0.365,
+   "s1_meditation": 0.212
+  },
+  "p": {
+   "const": 1.0,
+   "frontal_alpha": 0.4211,
+   "base": 0.0402,
+   "s1_meditation": 0.2181
+  },
+  "ci": {
+   "const": [
+    -0.339,
+    0.339
+   ],
+   "frontal_alpha": [
+    -0.209,
+    0.486
+   ],
+   "base": [
+    -0.712,
+    -0.017
+   ],
+   "s1_meditation": [
+    -0.132,
+    0.556
+   ]
+  }
+ }
+}

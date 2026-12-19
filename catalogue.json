@@ -1,0 +1,11 @@
+{
+  "id": "eegLearningRateMeta",
+  "title": "EegLearningRateMeta",
+  "oneLiner": "eegLearningRate Metaanalysis",
+  "demoUrl": "https://github.com/kylemath/eegLearningRateMeta",
+  "screenshot": "https://raw.githubusercontent.com/kylemath/eegLearningRateMeta/main/screenshot.png",
+  "kind": "project",
+  "categories": [],
+  "tags": [],
+  "status": "published"
+}

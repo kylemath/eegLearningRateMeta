@@ -1,0 +1,75 @@
+n blocks 285 within-folder similarity: median 0.65, 5th pct 0.03
+between-folder similarity: median -0.02, 99.9th pct 0.65, max 1.00
+top between-folder pairs:
+  0.48 BCI2000Control/S006 JointLearning/S014
+  0.41 JointLearning/S005 TactileControl/S004
+  0.39 TactileControl/S003 TactileControl/S007
+  0.39 TactileControl/S005 TactileControl/S007
+  0.38 EEGNetControl/S004 JointLearning/S013
+  0.37 JointLearning/S008 TactileControl/S004
+  0.37 BCI2000Control/S004 EEGNetControl/S008
+  0.35 BCI2000Control/S002 JointLearning/S006
+  0.35 JointLearning/S003 JointLearning/S005
+  0.33 BCI2000Control/S008 EEGNetControl/S004
+  0.33 JointLearning/S007 JointLearning/S008
+  0.33 EEGNetControl/S004 EEGNetControl/S006
+within-folder mean similarity per folder (min 5): [(np.float64(0.18), np.str_('EEGNetControl/S007')), (np.float64(0.35), np.str_('JointLearning/S009')), (np.float64(0.37), np.str_('EEGNetControl/S006')), (np.float64(0.38), np.str_('EEGNetControl/S005')), (np.float64(0.39), np.str_('EEGNetControl/S001'))]
+run0 of EEGNetControl S003 best matching folders (non-run0 blocks): [('TactileControl/S006', 0.53), ('TactileControl/S002', 0.34), ('EEGNetControl/S003', 0.21), ('BCI2000Control/S005', 0.2)]
+run0 of EEGNetControl S007 best matching folders (non-run0 blocks): [('TactileControl/S006', 0.53), ('TactileControl/S002', 0.34), ('EEGNetControl/S003', 0.21), ('BCI2000Control/S005', 0.2)]
+benchmark: sess01->sess02 self-match top-1 rate = 0.95 (n=39)
+                 folder  r_own  rank_own                 best  r_best
+0   BCI2000Control/S001   0.89         1  BCI2000Control/S001    0.89
+1   BCI2000Control/S002   0.55         1  BCI2000Control/S002    0.55
+2   BCI2000Control/S003   0.45         2   JointLearning/S002    0.53
+3   BCI2000Control/S004   0.89         1  BCI2000Control/S004    0.89
+4   BCI2000Control/S005   0.78         1  BCI2000Control/S005    0.78
+5   BCI2000Control/S006   0.50         1  BCI2000Control/S006    0.50
+6   BCI2000Control/S007   0.63         1  BCI2000Control/S007    0.63
+7   BCI2000Control/S008   0.82         1  BCI2000Control/S008    0.82
+8    EEGNetControl/S001  -0.42        36   EEGNetControl/S004    0.58
+9    EEGNetControl/S002   0.03        17   JointLearning/S003    0.53
+10   EEGNetControl/S003   0.32         5  TactileControl/S006    0.46
+11   EEGNetControl/S004  -0.26        33  BCI2000Control/S001    0.41
+12   EEGNetControl/S005  -0.15        38  BCI2000Control/S003    0.23
+13   EEGNetControl/S006  -0.56        39  TactileControl/S007    0.70
+14   EEGNetControl/S007   0.13        13  TactileControl/S006    0.46
+15   EEGNetControl/S008   0.69         1   EEGNetControl/S008    0.69
+16   JointLearning/S001   0.68         1   JointLearning/S001    0.68
+17   JointLearning/S002   0.49         2   JointLearning/S001    0.49
+18   JointLearning/S003   0.77         1   JointLearning/S003    0.77
+19   JointLearning/S004   0.77         1   JointLearning/S004    0.77
+20   JointLearning/S005   0.75         1   JointLearning/S005    0.75
+21   JointLearning/S006   0.66         1   JointLearning/S006    0.66
+22   JointLearning/S007   0.67         1   JointLearning/S007    0.67
+23   JointLearning/S008   0.56         1   JointLearning/S008    0.56
+24   JointLearning/S009   0.75         1   JointLearning/S009    0.75
+25   JointLearning/S010   0.58         1   JointLearning/S010    0.58
+26   JointLearning/S011   0.57         1   JointLearning/S011    0.57
+27   JointLearning/S012   0.37         2   EEGNetControl/S001    0.37
+28   JointLearning/S013   0.80         1   JointLearning/S013    0.80
+29   JointLearning/S014   0.78         1   JointLearning/S014    0.78
+30   JointLearning/S015   0.66         1   JointLearning/S015    0.66
+31  TactileControl/S001   0.55         1  TactileControl/S001    0.55
+32  TactileControl/S002   0.73         1  TactileControl/S002    0.73
+33  TactileControl/S003   0.68         1  TactileControl/S003    0.68
+34  TactileControl/S004   0.88         1  TactileControl/S004    0.88
+35  TactileControl/S005   0.73         1  TactileControl/S005    0.73
+36  TactileControl/S006   0.83         1  TactileControl/S006    0.83
+37  TactileControl/S007   0.80         1  TactileControl/S007    0.80
+38  TactileControl/S008   0.60         1  TactileControl/S008    0.60
+run0 self-match top-1 rate by group: {'BCI2000Control': 0.88, 'EEGNetControl': 0.12, 'JointLearning': 0.87, 'TactileControl': 1.0}
+sess01 vs sess02 similarity: same folder median 0.74 (min 0.19); different folders median -0.02, max 0.60
+most similar different-folder pair: ('JointLearning', 'S014') ('BCI2000Control', 'S006') 0.6
+folder self split-half similarity: median 0.89, min 0.35
+cross-folder similarity: median -0.02, 95th 0.42, 99th 0.55, max 0.72
+                 folder  self_splithalf           best_other  r_best_other
+29   JointLearning/S014            0.95  BCI2000Control/S006          0.72
+5   BCI2000Control/S006            0.58   JointLearning/S014          0.72
+11   EEGNetControl/S004            0.91   EEGNetControl/S006          0.70
+13   EEGNetControl/S006            0.95   EEGNetControl/S004          0.70
+28   JointLearning/S013            0.95   EEGNetControl/S004          0.63
+21   JointLearning/S006            0.78  BCI2000Control/S002          0.59
+1   BCI2000Control/S002            0.80   JointLearning/S006          0.59
+6   BCI2000Control/S007            0.93   EEGNetControl/S005          0.58
+12   EEGNetControl/S005            0.82  BCI2000Control/S007          0.58
+23   JointLearning/S008            0.90  TactileControl/S004          0.56

@@ -1,0 +1,87 @@
+                                                                                     analysis   n      r      p  ci_lo  ci_hi    rho  p_rho
+0   PRIMARY rest frontal alpha 8-12 (CAR) vs PVC slope over runs 1..24 (LR+UD, task-adjusted)  33  0.165  0.358 -0.103  0.427  0.222  0.215
+1                       SECONDARY (pooling) ITI frontal alpha (Stieger def.) vs primary slope  33  0.343  0.051  0.003  0.655  0.367  0.036
+2                   SECONDARY (pooling) ITI frontal delta 1-3 (Stieger def.) vs primary slope  33  0.355  0.042  0.058  0.600  0.354  0.043
+3                                                    per-task: rest frontal alpha vs slope LR  33 -0.090  0.617 -0.322  0.153 -0.113  0.533
+4                                                     per-task: ITI frontal alpha vs slope LR  33  0.053  0.769 -0.279  0.406  0.024  0.893
+5                                                    per-task: rest frontal alpha vs slope UD  33  0.338  0.054  0.075  0.586  0.393  0.024
+6                                                     per-task: ITI frontal alpha vs slope UD  33  0.464  0.007  0.192  0.691  0.420  0.015
+7                                                EXPL rest frontal delta 1-4 vs primary slope  33  0.360  0.040  0.075  0.603  0.403  0.020
+8                                                  EXPL rest posterior alpha vs primary slope  33  0.175  0.329 -0.117  0.431  0.231  0.195
+9                                       EXPL rest central mu (C3,CZ,C4) 8-12 vs primary slope  33  0.097  0.591 -0.173  0.366  0.183  0.307
+10                                              EXPL rest frontal alpha 7-13 vs primary slope  33  0.211  0.238 -0.052  0.456  0.300  0.090
+11                                                EXPL ITI frontal delta 1-4 vs primary slope  33  0.361  0.039  0.063  0.598  0.364  0.037
+12                                                  EXPL ITI posterior alpha vs primary slope  33  0.284  0.110 -0.050  0.593  0.376  0.031
+13                                                               EXPL ITI mu vs primary slope  33  0.190  0.290 -0.129  0.509  0.279  0.115
+14                                               EXPL ITI frontal alpha 7-13 vs primary slope  33  0.390  0.025  0.073  0.679  0.435  0.011
+15             EXPL ITI frontal alpha, part-1 (pre-intervention) trials only vs primary slope  33  0.391  0.025  0.090  0.673  0.461  0.007
+16                                          EXPL target-window frontal alpha vs primary slope  33  0.293  0.098 -0.029  0.612  0.353  0.044
+17                                      EXPL target-window frontal delta 1-3 vs primary slope  33  0.308  0.082  0.019  0.570  0.288  0.104
+18                                    EXPL rest frontal alpha, raw reference vs primary slope  33  0.057  0.753 -0.219  0.347  0.161  0.369
+19                                     EXPL ITI frontal alpha, raw reference vs primary slope  33  0.171  0.342 -0.128  0.553  0.365  0.037
+20                                     EXPL rest alpha vs within-session-1 slope (runs 1..12)  33  0.099  0.585 -0.245  0.454  0.130  0.470
+21                                      EXPL ITI alpha vs within-session-1 slope (runs 1..12)  33  0.137  0.448 -0.236  0.492  0.120  0.505
+22                                     EXPL rest delta vs within-session-1 slope (runs 1..12)  33  0.101  0.578 -0.210  0.363  0.092  0.612
+23                                      EXPL ITI delta vs within-session-1 slope (runs 1..12)  33  0.020  0.912 -0.297  0.348  0.056  0.756
+24                                      EXPL rest alpha vs session-2 minus session-1 mean PVC  33  0.133  0.461 -0.192  0.448  0.215  0.230
+25                                       EXPL ITI alpha vs session-2 minus session-1 mean PVC  33  0.319  0.071 -0.068  0.674  0.357  0.042
+26                                      EXPL rest delta vs session-2 minus session-1 mean PVC  33  0.347  0.048  0.059  0.611  0.399  0.022
+27                                       EXPL ITI delta vs session-2 minus session-1 mean PVC  33  0.389  0.025  0.086  0.653  0.401  0.021
+28                                                     EXPL rest alpha vs log-run-index slope  33  0.100  0.580 -0.166  0.391  0.198  0.270
+29                                                      EXPL ITI alpha vs log-run-index slope  33  0.275  0.121 -0.068  0.637  0.339  0.054
+30                                                     EXPL rest delta vs log-run-index slope  33  0.309  0.080  0.007  0.573  0.336  0.056
+31                                                      EXPL ITI delta vs log-run-index slope  33  0.301  0.089  0.013  0.545  0.310  0.079
+32                                               EXPL rest alpha vs last 6 minus first 6 runs  33  0.185  0.303 -0.061  0.427  0.211  0.239
+33                                                EXPL ITI alpha vs last 6 minus first 6 runs  33  0.341  0.052  0.038  0.639  0.341  0.052
+34                                               EXPL rest delta vs last 6 minus first 6 runs  33  0.349  0.046  0.074  0.579  0.382  0.028
+35                                                EXPL ITI delta vs last 6 minus first 6 runs  33  0.299  0.091  0.003  0.546  0.305  0.084
+36                                      EXPL rest alpha vs session-aware within-session slope  33  0.174  0.334 -0.139  0.469  0.194  0.280
+37                                       EXPL ITI alpha vs session-aware within-session slope  33  0.235  0.188 -0.109  0.543  0.199  0.268
+38                                      EXPL rest delta vs session-aware within-session slope  33  0.210  0.241 -0.127  0.498  0.265  0.136
+39                                       EXPL ITI delta vs session-aware within-session slope  33  0.076  0.675 -0.246  0.353  0.030  0.869
+40                                          EXPL rest alpha vs session-aware session-2 effect  33  0.133  0.461 -0.187  0.446  0.215  0.230
+41                                           EXPL ITI alpha vs session-aware session-2 effect  33  0.319  0.071 -0.071  0.678  0.357  0.042
+42                                          EXPL rest delta vs session-aware session-2 effect  33  0.347  0.048  0.054  0.613  0.399  0.022
+43                                           EXPL ITI delta vs session-aware session-2 effect  33  0.389  0.025  0.078  0.645  0.401  0.021
+44                                                      EXPL rest alpha vs within-S1 slope LR  33  0.038  0.835 -0.327  0.365  0.023  0.900
+45                                                       EXPL ITI alpha vs within-S1 slope LR  33  0.004  0.983 -0.363  0.347 -0.021  0.907
+46                                                      EXPL rest delta vs within-S1 slope LR  33  0.002  0.990 -0.348  0.330  0.004  0.982
+47                                                       EXPL ITI delta vs within-S1 slope LR  33 -0.062  0.732 -0.416  0.257 -0.141  0.433
+48                                                      EXPL rest alpha vs within-S1 slope UD  33  0.119  0.508 -0.194  0.438  0.192  0.286
+49                                                       EXPL ITI alpha vs within-S1 slope UD  33  0.219  0.221 -0.136  0.527  0.184  0.305
+50                                                      EXPL rest delta vs within-S1 slope UD  33  0.161  0.370 -0.114  0.429  0.112  0.536
+51                                                       EXPL ITI delta vs within-S1 slope UD  33  0.100  0.578 -0.213  0.420  0.133  0.461
+52                                                                 EXPL rest alpha vs gain LR  33 -0.109  0.548 -0.387  0.191 -0.047  0.795
+53                                                                  EXPL ITI alpha vs gain LR  33  0.043  0.811 -0.339  0.423  0.065  0.721
+54                                                                 EXPL rest delta vs gain LR  33  0.243  0.173 -0.084  0.536  0.266  0.135
+55                                                                  EXPL ITI delta vs gain LR  33  0.212  0.237 -0.088  0.490  0.229  0.199
+56                                                                 EXPL rest alpha vs gain UD  33  0.325  0.065  0.042  0.606  0.400  0.021
+57                                                                  EXPL ITI alpha vs gain UD  33  0.457  0.007  0.160  0.714  0.471  0.006
+58                                                                 EXPL rest delta vs gain UD  33  0.291  0.100  0.025  0.531  0.283  0.111
+59                                                                  EXPL ITI delta vs gain UD  33  0.389  0.025  0.106  0.634  0.443  0.010
+60                                   EXPL rest alpha vs within-S1 slope, all subjects with S1  36  0.058  0.738 -0.255  0.385  0.111  0.518
+61                                    EXPL ITI alpha vs within-S1 slope, all subjects with S1  36  0.068  0.692 -0.263  0.424  0.070  0.686
+62                      SENS rest alpha vs slope incl. single-session subjects (12-run slope)  37  0.039  0.818 -0.154  0.331  0.161  0.341
+63                                                          baseline PVC (S1 part 1) vs slope  33 -0.427  0.013 -0.636 -0.156 -0.430  0.012
+64                                                         rest frontal alpha vs baseline PVC  33  0.141  0.434 -0.208  0.456  0.118  0.512
+65                                                          ITI frontal alpha vs baseline PVC  33 -0.020  0.914 -0.332  0.302  0.029  0.874
+66                                                             rest frontal alpha vs mean PVC  33  0.244  0.171 -0.137  0.550  0.260  0.144
+67                                                      rest vs ITI frontal alpha (agreement)  33  0.812  0.000  0.668  0.914  0.810  0.000
+68                                       EXPL rest alpha vs slope, S1 meditation (MM+MC) only  20  0.250  0.287 -0.117  0.609  0.323  0.164
+69                                             EXPL rest alpha vs slope, S1 control (CM) only  13  0.042  0.891 -0.344  0.396  0.082  0.789
+alpha {"y": "slope", "n": 33, "r2": 0.027316702989216624, "beta": {"const": 0.0, "frontal_alpha": 0.165}, "p": {"const": 1.0, "frontal_alpha": 0.358}, "ci": {"const": [-0.356, 0.356], "frontal_alpha": [-0.196, 0.527]}}
+alpha+base {"y": "slope", "n": 33, "r2": 0.23397680631710593, "beta": {"const": 0.0, "frontal_alpha": 0.23, "base": -0.459}, "p": {"const": 1.0, "frontal_alpha": 0.1645, "base": 0.0079}, "ci": {"const": [-0.321, 0.321], "frontal_alpha": [-0.1, 0.56], "base": [-0.789, -0.13]}}
+alpha+base+group3 {"y": "slope", "n": 33, "r2": 0.269096811974431, "beta": {"const": 0.142, "frontal_alpha": 0.271, "base": -0.462, "group_MC": -0.041, "group_MM": -0.427}, "p": {"const": 0.5809, "frontal_alpha": 0.1176, "base": 0.0086, "group_MC": 0.9166, "group_MM": 0.2828}, "ci": {"const": [-0.378, 0.662], "frontal_alpha": [-0.073, 0.615], "base": [-0.797, -0.127], "group_MC": [-0.831, 0.75], "group_MM": [-1.226, 0.372]}}
+alpha+base+s1med {"y": "slope", "n": 33, "r2": 0.24701613360650887, "beta": {"const": 0.0, "frontal_alpha": 0.236, "base": -0.456, "s1_meditation": -0.114}, "p": {"const": 1.0, "frontal_alpha": 0.159, "base": 0.009, "s1_meditation": 0.4842}, "ci": {"const": [-0.325, 0.325], "frontal_alpha": [-0.098, 0.569], "base": [-0.789, -0.123], "s1_meditation": [-0.445, 0.216]}}
+ITIalpha+base+group3 {"y": "slope", "n": 33, "r2": 0.3369682509424965, "beta": {"const": 0.121, "frontal_alpha_iti": 0.381, "base": -0.417, "group_MC": 0.04, "group_MM": -0.437}, "p": {"const": 0.6217, "frontal_alpha_iti": 0.0235, "base": 0.0114, "group_MC": 0.9155, "group_MM": 0.2464}, "ci": {"const": [-0.374, 0.615], "frontal_alpha_iti": [0.055, 0.708], "base": [-0.733, -0.102], "group_MC": [-0.719, 0.799], "group_MM": [-1.194, 0.319]}}
+delta+base+group3 {"y": "slope", "n": 33, "r2": 0.2695210283831341, "beta": {"const": 0.125, "frontal_delta": 0.277, "base": -0.342, "group_MC": -0.04, "group_MM": -0.374}, "p": {"const": 0.625, "frontal_delta": 0.1164, "base": 0.0529, "group_MC": 0.9188, "group_MM": 0.3408}, "ci": {"const": [-0.394, 0.645], "frontal_delta": [-0.073, 0.628], "base": [-0.689, 0.005], "group_MC": [-0.83, 0.751], "group_MM": [-1.164, 0.416]}}
+ITIdelta+base+group3 {"y": "slope", "n": 33, "r2": 0.32870320353208793, "beta": {"const": -0.002, "frontal_delta_iti": 0.373, "base": -0.437, "group_MC": 0.146, "group_MM": -0.139}, "p": {"const": 0.9932, "frontal_delta_iti": 0.0286, "base": 0.0088, "group_MC": 0.7056, "group_MM": 0.7151}, "ci": {"const": [-0.513, 0.508], "frontal_delta_iti": [0.042, 0.704], "base": [-0.754, -0.119], "group_MC": [-0.638, 0.93], "group_MM": [-0.911, 0.633]}}
+LR: alpha+baseLR+group3 {"y": "slope_LR", "n": 33, "r2": 0.338792279936994, "beta": {"const": 0.292, "frontal_alpha": 0.086, "base_LR": -0.513, "group_MC": -0.182, "group_MM": -0.783}, "p": {"const": 0.2362, "frontal_alpha": 0.6018, "base_LR": 0.0033, "group_MC": 0.6264, "group_MM": 0.0443}, "ci": {"const": [-0.202, 0.787], "frontal_alpha": [-0.248, 0.42], "base_LR": [-0.84, -0.186], "group_MC": [-0.938, 0.574], "group_MM": [-1.544, -0.021]}}
+UD: alpha+baseUD+group3 {"y": "slope_UD", "n": 33, "r2": 0.3214015732279698, "beta": {"const": -0.079, "frontal_alpha": 0.35, "base_UD": -0.451, "group_MC": 0.142, "group_MM": 0.12}, "p": {"const": 0.7478, "frontal_alpha": 0.037, "base_UD": 0.0074, "group_MC": 0.706, "group_MM": 0.7516}, "ci": {"const": [-0.58, 0.421], "frontal_alpha": [0.023, 0.678], "base_UD": [-0.772, -0.131], "group_MC": [-0.62, 0.903], "group_MM": [-0.651, 0.892]}}
+gain: alpha+base+group3 {"y": "gain_s2_s1", "n": 33, "r2": 0.24694520544458143, "beta": {"const": 0.246, "frontal_alpha": 0.233, "base": -0.418, "group_MC": -0.233, "group_MM": -0.578}, "p": {"const": 0.348, "frontal_alpha": 0.1816, "base": 0.0176, "group_MC": 0.5566, "group_MM": 0.1552}, "ci": {"const": [-0.282, 0.774], "frontal_alpha": [-0.116, 0.582], "base": [-0.758, -0.079], "group_MC": [-1.036, 0.569], "group_MM": [-1.389, 0.233]}}
+slope_s1: alpha+base+s1med {"y": "slope_s1", "n": 33, "r2": 0.1804933380461763, "beta": {"const": 0.0, "frontal_alpha": 0.139, "base": -0.365, "s1_meditation": 0.212}, "p": {"const": 1.0, "frontal_alpha": 0.4211, "base": 0.0402, "s1_meditation": 0.2181}, "ci": {"const": [-0.339, 0.339], "frontal_alpha": [-0.209, 0.486], "base": [-0.712, -0.017], "s1_meditation": [-0.132, 0.556]}}
+rest_alpha max|r|=0.37 at AF3, min p=0.039, min q=0.69, min p_maxperm=0.20
+rest_delta max|r|=0.44 at C1, min p=0.011, min q=0.08, min p_maxperm=0.10
+iti_alpha max|r|=0.54 at AF3, min p=0.005, min q=0.16, min p_maxperm=0.01
+iti_delta13 max|r|=0.49 at FC1, min p=0.004, min q=0.05, min p_maxperm=0.05
+primary n 33 slope mean/sd 0.37428796531233693 0.6785283266585008 group slope t-test p 0.003359694970492035

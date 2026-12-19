@@ -1,0 +1,182 @@
+{
+ "alpha": {
+  "n": 29,
+  "r2": 0.0002315775031884737,
+  "beta": {
+   "const": 0.0,
+   "frontal_alpha": 0.015
+  },
+  "p": {
+   "const": 1.0,
+   "frontal_alpha": 0.9376
+  },
+  "ci": {
+   "const": [
+    -0.388,
+    0.388
+   ],
+   "frontal_alpha": [
+    -0.38,
+    0.41
+   ]
+  }
+ },
+ "alpha+base": {
+  "n": 29,
+  "r2": 0.6694482094474521,
+  "beta": {
+   "const": 0.0,
+   "frontal_alpha": -0.067,
+   "base": -0.822
+  },
+  "p": {
+   "const": 1.0,
+   "frontal_alpha": 0.5569,
+   "base": 0.0
+  },
+  "ci": {
+   "const": [
+    -0.228,
+    0.228
+   ],
+   "frontal_alpha": [
+    -0.3,
+    0.166
+   ],
+   "base": [
+    -1.055,
+    -0.589
+   ]
+  }
+ },
+ "alpha+base+order+montage": {
+  "n": 29,
+  "r2": 0.6873844806733465,
+  "beta": {
+   "const": 0.0,
+   "frontal_alpha": -0.097,
+   "base": -0.806,
+   "order_pos": 0.109,
+   "order_pos_change": 0.009,
+   "no_cz": 0.132
+  },
+  "p": {
+   "const": 1.0,
+   "frontal_alpha": 0.4306,
+   "base": 0.0,
+   "order_pos": 0.4197,
+   "order_pos_change": 0.9416,
+   "no_cz": 0.3237
+  },
+  "ci": {
+   "const": [
+    -0.237,
+    0.237
+   ],
+   "frontal_alpha": [
+    -0.346,
+    0.153
+   ],
+   "base": [
+    -1.059,
+    -0.554
+   ],
+   "order_pos": [
+    -0.165,
+    0.382
+   ],
+   "order_pos_change": [
+    -0.252,
+    0.27
+   ],
+   "no_cz": [
+    -0.138,
+    0.401
+   ]
+  }
+ },
+ "delta+base": {
+  "n": 29,
+  "r2": 0.6714067840512337,
+  "beta": {
+   "const": 0.0,
+   "frontal_delta": 0.082,
+   "base": -0.798
+  },
+  "p": {
+   "const": 1.0,
+   "frontal_delta": 0.481,
+   "base": 0.0
+  },
+  "ci": {
+   "const": [
+    -0.227,
+    0.227
+   ],
+   "frontal_delta": [
+    -0.154,
+    0.318
+   ],
+   "base": [
+    -1.035,
+    -0.562
+   ]
+  }
+ },
+ "EO alpha+base": {
+  "n": 27,
+  "r2": 0.6717199367854243,
+  "beta": {
+   "const": 0.0,
+   "frontal_alpha_eo": -0.094,
+   "base": -0.807
+  },
+  "p": {
+   "const": 1.0,
+   "frontal_alpha_eo": 0.4293,
+   "base": 0.0
+  },
+  "ci": {
+   "const": [
+    -0.237,
+    0.237
+   ],
+   "frontal_alpha_eo": [
+    -0.336,
+    0.148
+   ],
+   "base": [
+    -1.049,
+    -0.565
+   ]
+  }
+ },
+ "task alpha+base": {
+  "n": 29,
+  "r2": 0.6793839074412165,
+  "beta": {
+   "const": 0.0,
+   "frontal_alpha_task": -0.12,
+   "base": -0.822
+  },
+  "p": {
+   "const": 1.0,
+   "frontal_alpha_task": 0.2892,
+   "base": 0.0
+  },
+  "ci": {
+   "const": [
+    -0.224,
+    0.224
+   ],
+   "frontal_alpha_task": [
+    -0.349,
+    0.108
+   ],
+   "base": [
+    -1.05,
+    -0.593
+   ]
+  }
+ }
+}

@@ -1,0 +1,75 @@
+                                                                                    analysis   n      r      p  ci_lo  ci_hi    rho  p_rho
+0   PRIMARY frontal alpha (day-1 1s ITI, CAR) vs within-condition FE PVC slope over days 1-5  25  0.061  0.773 -0.286  0.419  0.023  0.913
+1                                                             EXPL frontal alpha713 vs slope  25  0.123  0.558 -0.258  0.475  0.060  0.776
+2                                                                EXPL frontal delta vs slope  25  0.366  0.072 -0.125  0.709  0.256  0.216
+3                                                              EXPL frontal delta13 vs slope  25  0.356  0.080 -0.113  0.695  0.261  0.208
+4                                                              EXPL posterior alpha vs slope  25 -0.049  0.816 -0.381  0.320 -0.108  0.606
+5                                                           EXPL posterior alpha713 vs slope  25 -0.017  0.935 -0.376  0.374 -0.073  0.728
+6                                                              EXPL posterior delta vs slope  25  0.364  0.073 -0.185  0.663  0.146  0.486
+7                                                            EXPL posterior delta13 vs slope  25  0.352  0.084 -0.172  0.654  0.132  0.528
+8                                                             EXPL posteriorS alpha vs slope  25 -0.044  0.835 -0.391  0.340 -0.082  0.696
+9                                                          EXPL posteriorS alpha713 vs slope  25 -0.009  0.967 -0.370  0.379 -0.045  0.832
+10                                                            EXPL posteriorS delta vs slope  25  0.360  0.077 -0.192  0.664  0.150  0.474
+11                                                          EXPL posteriorS delta13 vs slope  25  0.348  0.088 -0.178  0.652  0.139  0.507
+12                                                                    EXPL mu alpha vs slope  25 -0.011  0.959 -0.325  0.335  0.042  0.841
+13                                                                 EXPL mu alpha713 vs slope  25  0.023  0.913 -0.286  0.385  0.059  0.779
+14                                                                    EXPL mu delta vs slope  25  0.225  0.280 -0.174  0.533  0.194  0.353
+15                                                                  EXPL mu delta13 vs slope  25  0.212  0.310 -0.172  0.523  0.198  0.344
+16                                                                   EXPL muS alpha vs slope  25 -0.003  0.990 -0.324  0.388  0.042  0.844
+17                                                                EXPL muS alpha713 vs slope  25  0.035  0.867 -0.294  0.414  0.095  0.653
+18                                                                   EXPL muS delta vs slope  25  0.223  0.284 -0.237  0.551  0.181  0.387
+19                                                                 EXPL muS delta13 vs slope  25  0.208  0.317 -0.236  0.523  0.190  0.363
+20                                                                    EXPL FZ alpha vs slope  25  0.042  0.840 -0.258  0.352  0.056  0.790
+21                                                                 EXPL FZ alpha713 vs slope  25  0.114  0.588 -0.204  0.447  0.122  0.560
+22                                                                    EXPL FZ delta vs slope  25  0.429  0.032 -0.064  0.742  0.307  0.136
+23                                                                  EXPL FZ delta13 vs slope  25  0.417  0.038 -0.080  0.726  0.312  0.130
+24                                                         EXPL frontal alpha vs slope_meanz  25  0.055  0.793 -0.350  0.447 -0.051  0.810
+25                                                    EXPL frontal delta(1-4) vs slope_meanz  25  0.289  0.162 -0.203  0.681  0.172  0.412
+26                                                          EXPL frontal alpha vs slope_blup  25  0.350  0.086 -0.093  0.642  0.246  0.236
+27                                                     EXPL frontal delta(1-4) vs slope_blup  25  0.239  0.250 -0.190  0.569  0.128  0.541
+28                                                            EXPL frontal alpha vs slope_2D  25  0.043  0.839 -0.237  0.362  0.078  0.709
+29                                                       EXPL frontal delta(1-4) vs slope_2D  25  0.402  0.046 -0.002  0.711  0.416  0.039
+30                                                            EXPL frontal alpha vs slope_1D  25  0.055  0.795 -0.432  0.438 -0.065  0.756
+31                                                       EXPL frontal delta(1-4) vs slope_1D  25  0.046  0.828 -0.395  0.464 -0.018  0.930
+32                                                           EXPL frontal alpha vs slope_log  25  0.072  0.734 -0.357  0.463 -0.037  0.861
+33                                                      EXPL frontal delta(1-4) vs slope_log  25  0.262  0.205 -0.260  0.641  0.175  0.402
+34                                                           EXPL frontal alpha vs lastfirst  25  0.066  0.753 -0.328  0.454 -0.067  0.751
+35                                                      EXPL frontal delta(1-4) vs lastfirst  25  0.300  0.146 -0.196  0.678  0.201  0.336
+36                                                                EXPL frontal alpha vs gain  25  0.086  0.684 -0.428  0.523  0.026  0.901
+37                                                           EXPL frontal delta(1-4) vs gain  25  0.069  0.743 -0.310  0.398  0.052  0.807
+38                                                           EXPL frontal alpha vs slope_run  25  0.183  0.382 -0.169  0.528  0.097  0.645
+39                                                      EXPL frontal delta(1-4) vs slope_run  25  0.398  0.049 -0.127  0.728  0.207  0.321
+40                                                            EXPL frontal alpha vs slope_MI  25 -0.093  0.658 -0.578  0.389 -0.203  0.330
+41                                                       EXPL frontal delta(1-4) vs slope_MI  25  0.184  0.379 -0.395  0.599  0.065  0.756
+42                                                           EXPL frontal alpha vs slope_OSA  25  0.031  0.884 -0.312  0.331  0.042  0.841
+43                                                      EXPL frontal delta(1-4) vs slope_OSA  25  0.095  0.651 -0.371  0.495  0.088  0.677
+44                                                         EXPL frontal alpha vs slope_MIOSA  25  0.256  0.218 -0.011  0.545  0.425  0.034
+45                                                    EXPL frontal delta(1-4) vs slope_MIOSA  25  0.168  0.423 -0.309  0.586  0.245  0.237
+46                                           EXPL frontal alpha vs per-condition slope 2D_MI  25 -0.003  0.990 -0.501  0.483 -0.136  0.516
+47                                        EXPL frontal alpha vs per-condition slope 2D_MIOSA  25  0.122  0.562 -0.159  0.423  0.223  0.284
+48                                       EXPL frontal alpha vs per-condition slope 2D_MIOSA1  25 -0.047  0.825 -0.360  0.259  0.014  0.948
+49                                       EXPL frontal alpha vs per-condition slope 2D_MIOSA2  25 -0.019  0.927 -0.382  0.368 -0.007  0.974
+50                                          EXPL frontal alpha vs per-condition slope 2D_OSA  25  0.039  0.853 -0.216  0.305  0.040  0.849
+51                                           EXPL frontal alpha vs per-condition slope LR_MI  25 -0.281  0.173 -0.519 -0.020 -0.400  0.048
+52                                        EXPL frontal alpha vs per-condition slope LR_MIOSA  25  0.523  0.007  0.190  0.781  0.466  0.019
+53                                          EXPL frontal alpha vs per-condition slope LR_OSA  25  0.113  0.590 -0.190  0.519  0.197  0.345
+54                                           EXPL frontal alpha vs per-condition slope UD_MI  25  0.047  0.823 -0.360  0.480  0.084  0.690
+55                                        EXPL frontal alpha vs per-condition slope UD_MIOSA  25 -0.133  0.527 -0.486  0.306 -0.029  0.890
+56                                          EXPL frontal alpha vs per-condition slope UD_OSA  25 -0.124  0.553 -0.521  0.259 -0.114  0.588
+57                                                    SENS frontal alpha window/ref=pre2_car  25  0.086  0.683 -0.231  0.443  0.057  0.787
+58                                                    EXPL frontal delta window/ref=pre2_car  25  0.363  0.075 -0.073  0.686  0.263  0.204
+59                                                     SENS frontal alpha window/ref=tgt_car  25  0.141  0.501 -0.183  0.481  0.189  0.365
+60                                                     EXPL frontal delta window/ref=tgt_car  25  0.338  0.098 -0.176  0.713  0.252  0.224
+61                                                     SENS frontal alpha window/ref=iti_raw  25  0.176  0.401 -0.117  0.464  0.131  0.533
+62                                                     EXPL frontal delta window/ref=iti_raw  25  0.243  0.241  0.013  0.615  0.285  0.168
+63                                SENS frontal alpha, earliest block only (day-1 LR_MI runs)  25  0.179  0.393 -0.160  0.535  0.167  0.425
+64                                                             baseline PVC (day 1) vs slope  25  0.072  0.733 -0.262  0.416  0.081  0.701
+65                                                             frontal alpha vs baseline PVC  25  0.251  0.227 -0.276  0.634  0.164  0.434
+66                                                                 frontal alpha vs mean PVC  25  0.357  0.080 -0.234  0.735  0.273  0.187
+alpha {'n': 25, 'r2': np.float64(0.003683615798834583), 'beta': {'const': -0.0, 'frontal_alpha': 0.061}, 'p': {'const': 1.0, 'frontal_alpha': 0.7732}, 'ci': [[-0.422, 0.422], [-0.37, 0.491]]}
+alpha+base {'n': 25, 'r2': np.float64(0.007096308713569699), 'beta': {'const': -0.0, 'frontal_alpha': 0.046, 'base': 0.06}, 'p': {'const': 1.0, 'frontal_alpha': 0.8374, 'base': 0.7859}, 'ci': [[-0.432, 0.432], [-0.41, 0.501], [-0.395, 0.515]]}
+delta+base {'n': 25, 'r2': np.float64(0.13819912242122856), 'beta': {'const': -0.0, 'frontal_delta': 0.365, 'base': 0.068}, 'p': {'const': 1.0, 'frontal_delta': 0.0789, 'base': 0.7357}, 'ci': [[-0.402, 0.402], [-0.046, 0.775], [-0.343, 0.478]]}
+alpha+delta+base {'n': 25, 'r2': np.float64(0.14018351529298556), 'beta': {'const': -0.0, 'frontal_alpha': -0.047, 'frontal_delta': 0.376, 'base': 0.079}, 'p': {'const': 1.0, 'frontal_alpha': 0.8279, 'frontal_delta': 0.0858, 'base': 0.7081}, 'ci': [[-0.412, 0.412], [-0.495, 0.4], [-0.058, 0.809], [-0.356, 0.515]]}
+alpha min q 0.9989200330279214 min p_maxperm 0.9072 max |r| 0.2287530536120968 at CB1
+delta min q 0.18921689460350802 min p_maxperm 0.1144 max |r| 0.5020211603816267 at FC2
+slope mean/sd 0.41731074753210223 3.0313436378382024 n 25 one-sample p 0.4978472502969452

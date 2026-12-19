@@ -1,0 +1,63 @@
+                                                            n  subj  ...   pvc  oacc
+group          sess tclass task_type       fmt   feedback            ...            
+BCI2000Control 0    LR     BCI2000_Run0_LR cell  True       8     8  ...  56.0  52.2
+               1    LR     BCI2000_LR      cell  True      48     8  ...  57.5  54.3
+               2    LR     BCI2000_LR      cell  True      48     8  ...  57.0  53.5
+               3    LR     BCI2000_LR      cell  True      48     8  ...  60.7  55.7
+                    UD     BCI2000_UD      cell  True      48     8  ...  65.1  52.4
+               4    2D     2D              cell  True      48     8  ...  34.6  28.0
+               5    2D     2D              cell  True      42     7  ...  39.6  29.0
+               6    2D     2D              cell  True      42     7  ...  41.2  30.0
+               7    LR     2D              array False      5     5  ...   NaN   NaN
+                                                 True      25     5  ...  66.4  56.3
+               8    2D     2D              array False      5     5  ...   NaN   NaN
+                                                 True      25     5  ...  51.4  37.2
+EEGNetControl  0    LR     BCI2000         cell  True       8     8  ...  50.6  50.2
+               1    LR     1D              array False      8     8  ...   NaN   NaN
+                                                 True      40     8  ...  55.6  52.8
+               2    LR     1D              array False      8     8  ...   NaN   NaN
+                                                 True      40     8  ...  55.3  53.2
+               3    2D     1D              array False      8     8  ...   NaN   NaN
+                                                 True      40     8  ...  60.2  55.1
+               4    2D     2D              array False      8     8  ...   NaN   NaN
+                                                 True      40     8  ...  41.3  32.8
+               5    2D     2D              array False      8     8  ...   NaN   NaN
+                                                 True      40     8  ...  43.5  33.1
+               6    2D     2D              array False      8     8  ...   NaN   NaN
+                                                 True      40     8  ...  49.4  34.0
+JointLearning  0    LR     BCI2000         cell  True      15    15  ...  60.5  55.0
+               1    LR     1D              array False     15    15  ...   NaN   NaN
+                                                 True      75    15  ...  73.3  64.5
+               2    LR     1D              array False     15    15  ...   NaN   NaN
+                                                 True      75    15  ...  76.8  67.4
+               3    2D     1D              array False     15    15  ...   NaN   NaN
+                                                 True      75    15  ...  79.8  70.8
+               4    2D     2D              array False     15    15  ...   NaN   NaN
+                                                 True      75    15  ...  69.5  58.8
+               5    2D     2D              array False      8     8  ...   NaN   NaN
+                                                 True      40     8  ...  72.7  61.0
+               6    2D     2D              array False      8     8  ...   NaN   NaN
+                                                 True      40     8  ...  75.2  62.6
+               7    LR     2D              array False      6     6  ...   NaN   NaN
+                                                 True      30     6  ...  86.1  86.2
+               8    2D     2D              array False      6     6  ...   NaN   NaN
+                                                 True      30     6  ...  81.5  70.6
+TactileControl 0    LR     BCI2000         cell  True       8     8  ...  50.8  51.9
+               1    LR     1D              array False      8     8  ...   NaN   NaN
+                                                 True      40     8  ...  64.3  57.3
+               2    LR     1D              array False      8     8  ...   NaN   NaN
+                                                 True      40     8  ...  61.8  56.1
+               3    2D     1D              array False      8     8  ...   NaN   NaN
+                                                 True      40     8  ...  62.4  57.7
+               4    2D     2D              array False      8     8  ...   NaN   NaN
+                                                 True      40     8  ...  43.7  36.4
+               5    2D     2D              array False      6     6  ...   NaN   NaN
+                                                 True      30     6  ...  39.9  33.5
+               6    2D     2D              array False      6     6  ...   NaN   NaN
+                                                 True      30     6  ...  43.8  33.0
+               7    LR     2D              array False      5     5  ...   NaN   NaN
+                                                 True      25     5  ...  64.0  57.3
+               8    2D     2D              array False      5     5  ...   NaN   NaN
+                                                 True      25     5  ...  37.9  33.8
+
+[59 rows x 5 columns]

@@ -1,0 +1,109 @@
+n subjects 34
+valid (non-empty, <=10 s) trials per subject in trials 1-100: median 97.0 min 74
+trials retained after 3SD trim, blocks 1-2: mean 93.1 min 74.0
+subject mean NARJ (trials 1-100), paper reports cluster ~ -7.75: median -7.70, range -8.29..-6.30
+slope_log12            mean +0.1946 sd 0.1994 median +0.2040 t=5.69 p=2.4e-06 n=34
+slope_lin_b1           mean +0.0124 sd 0.0124 median +0.0134 t=5.81 p=1.69e-06 n=34
+slope_lin12            mean +0.0044 sd 0.0060 median +0.0050 t=4.23 p=0.000175 n=34
+slope_log_b1           mean +0.2680 sd 0.2128 median +0.2878 t=7.34 p=1.97e-08 n=34
+gain12                 mean +0.5579 sd 0.6368 median +0.5361 t=5.11 p=1.34e-05 n=34
+slope_log_all_wdummy   mean +0.1604 sd 0.1372 median +0.1569 t=6.82 p=8.94e-08 n=34
+gain_b5_b1             mean +0.3217 sd 0.3676 median +0.2733 t=5.10 p=1.36e-05 n=34
+weight_effect          mean -0.0641 sd 0.1389 median -0.0324 t=-2.69 p=0.0111 n=34
+weight_cost            mean -0.0668 sd 0.4300 median -0.0650 t=-0.91 p=0.371 n=34
+weight_adapt_slope     mean +0.0644 sd 0.1454 median +0.0364 t=2.58 p=0.0144 n=34
+baseline_perf          mean +7.1345 sd 0.5183 median +7.2408 t=80.27 p=2.04e-39 n=34
+mean_perf12            mean +7.6226 sd 0.4552 median +7.7016 t=97.65 p=3.25e-42 n=34
+exp_tau                mean +66.0608 sd 154.9612 median +8.2430 t=2.49 p=0.0182 n=34
+exp_A                  mean +1.7494 sd 3.3907 median +1.3886 t=3.01 p=0.005 n=34
+split-half (odd/even trials) reliability of primary slope: r=0.68, Spearman-Brown=0.81
+corr(baseline_perf, slope_log12) r=-0.63
+corr(slope_log12, slope_lin_b1) r=0.84; corr(slope_log12, gain12) r=0.95
+                                                                                                analysis   n      r      p  ci_lo  ci_hi    rho  p_rho
+0                       PRIMARY frontal alpha 8-12 (pre-rest, CAR) vs slope perf~ln(trial), trials 1-100  34 -0.169  0.340 -0.443  0.129 -0.193  0.273
+1                                                        EXPL pre-rest frontal alpha713 vs primary slope  34 -0.140  0.431 -0.409  0.143 -0.154  0.386
+2                                                           EXPL pre-rest frontal delta vs primary slope  34 -0.021  0.908 -0.402  0.329  0.017  0.924
+3                                                         EXPL pre-rest posterior alpha vs primary slope  34 -0.183  0.301 -0.478  0.143 -0.160  0.367
+4                                                      EXPL pre-rest posterior alpha713 vs primary slope  34 -0.173  0.328 -0.469  0.141 -0.163  0.358
+5                                                         EXPL pre-rest posterior delta vs primary slope  34  0.022  0.903 -0.328  0.382  0.092  0.604
+6                                                                EXPL pre-rest mu alpha vs primary slope  34 -0.027  0.881 -0.303  0.249 -0.043  0.808
+7                                                             EXPL pre-rest mu alpha713 vs primary slope  34 -0.009  0.960 -0.275  0.257 -0.046  0.798
+8                                                                EXPL pre-rest mu delta vs primary slope  34  0.056  0.752 -0.269  0.331  0.040  0.821
+9                                                                EXPL pre-rest Fz alpha vs primary slope  34 -0.153  0.386 -0.431  0.145 -0.198  0.260
+10                                                            EXPL pre-rest Fz alpha713 vs primary slope  34 -0.117  0.509 -0.393  0.167 -0.141  0.426
+11                                                               EXPL pre-rest Fz delta vs primary slope  34  0.010  0.954 -0.393  0.318  0.008  0.962
+12                                     EXPL block-1 trial-baseline (task) frontal alpha vs primary slope  34 -0.082  0.644 -0.339  0.213 -0.043  0.809
+13                                     EXPL block-1 trial-baseline (task) frontal delta vs primary slope  34 -0.054  0.762 -0.342  0.214 -0.032  0.856
+14                                   EXPL block-1 trial-baseline (task) posterior alpha vs primary slope  34 -0.085  0.634 -0.379  0.251  0.028  0.877
+15                                          EXPL block-1 trial-baseline (task) mu alpha vs primary slope  34 -0.047  0.793 -0.290  0.218 -0.022  0.904
+16                                    EXPL pre-rest raw reference (TPP9h) frontal alpha vs primary slope  34 -0.036  0.838 -0.326  0.249 -0.046  0.798
+17                                    EXPL pre-rest raw reference (TPP9h) frontal delta vs primary slope  34  0.003  0.986 -0.367  0.369  0.083  0.641
+18                                  EXPL pre-rest raw reference (TPP9h) posterior alpha vs primary slope  34 -0.113  0.524 -0.418  0.195 -0.111  0.531
+19                                         EXPL pre-rest raw reference (TPP9h) mu alpha vs primary slope  34  0.010  0.954 -0.261  0.268 -0.033  0.854
+20          EXPL post-rest (AFTER learning; not a predictor, descriptive) frontal alpha vs primary slope  34 -0.043  0.808 -0.321  0.233 -0.074  0.676
+21          EXPL post-rest (AFTER learning; not a predictor, descriptive) frontal delta vs primary slope  34 -0.001  0.996 -0.370  0.322 -0.026  0.886
+22        EXPL post-rest (AFTER learning; not a predictor, descriptive) posterior alpha vs primary slope  34 -0.093  0.601 -0.400  0.219 -0.088  0.620
+23               EXPL post-rest (AFTER learning; not a predictor, descriptive) mu alpha vs primary slope  34  0.029  0.869 -0.242  0.284 -0.014  0.938
+24                                                 EXPL frontal alpha (pre-rest) vs linear slope block 1  34 -0.094  0.597 -0.392  0.222 -0.116  0.515
+25                                                 EXPL frontal delta (pre-rest) vs linear slope block 1  34  0.167  0.346 -0.228  0.481  0.159  0.368
+26                                               EXPL frontal alpha (pre-rest) vs ln-trial slope block 1  34 -0.081  0.650 -0.375  0.237 -0.154  0.385
+27                                               EXPL frontal delta (pre-rest) vs ln-trial slope block 1  34  0.183  0.301 -0.231  0.525  0.125  0.483
+28                                            EXPL frontal alpha (pre-rest) vs linear slope trials 1-100  34 -0.205  0.244 -0.462  0.073 -0.230  0.191
+29                                            EXPL frontal delta (pre-rest) vs linear slope trials 1-100  34 -0.102  0.566 -0.461  0.246 -0.117  0.509
+30                                      EXPL frontal alpha (pre-rest) vs gain (trials 81-100 minus 1-10)  34 -0.131  0.460 -0.416  0.165 -0.163  0.358
+31                                      EXPL frontal delta (pre-rest) vs gain (trials 81-100 minus 1-10)  34  0.000  1.000 -0.434  0.397 -0.060  0.735
+32                                                EXPL frontal alpha (pre-rest) vs exponential amplitude  34 -0.046  0.797 -0.275  0.187 -0.034  0.848
+33                                                EXPL frontal delta (pre-rest) vs exponential amplitude  34  0.439  0.009  0.142  0.680  0.305  0.079
+34                                   EXPL frontal alpha (pre-rest) vs exponential time constant (trials)  34  0.170  0.336 -0.196  0.455 -0.043  0.811
+35                                   EXPL frontal delta (pre-rest) vs exponential time constant (trials)  34 -0.055  0.759 -0.276  0.204 -0.152  0.392
+36                         EXPL frontal alpha (pre-rest) vs ln-trial slope all 250 trials + weight dummy  34 -0.373  0.030 -0.600 -0.079 -0.378  0.027
+37                         EXPL frontal delta (pre-rest) vs ln-trial slope all 250 trials + weight dummy  34 -0.090  0.614 -0.511  0.335 -0.174  0.326
+38                                  EXPL frontal alpha (pre-rest) vs linear slope all 250 + weight dummy  34 -0.348  0.044 -0.596 -0.025 -0.346  0.045
+39                                  EXPL frontal delta (pre-rest) vs linear slope all 250 + weight dummy  34 -0.123  0.490 -0.569  0.389 -0.196  0.267
+40                                             EXPL frontal alpha (pre-rest) vs block5 minus block1 mean  34 -0.348  0.044 -0.594 -0.046 -0.357  0.038
+41                                             EXPL frontal delta (pre-rest) vs block5 minus block1 mean  34 -0.160  0.367 -0.531  0.282 -0.214  0.225
+42                   EXPL frontal alpha (pre-rest) vs weight cost (first10 of block3 - last10 of block2)  34  0.186  0.292 -0.095  0.442  0.166  0.349
+43                   EXPL frontal delta (pre-rest) vs weight cost (first10 of block3 - last10 of block2)  34  0.195  0.270 -0.198  0.546  0.180  0.308
+44                            EXPL frontal alpha (pre-rest) vs ln-trial slope within weighted blocks 3-4  34 -0.184  0.298 -0.403  0.054 -0.228  0.196
+45                            EXPL frontal delta (pre-rest) vs ln-trial slope within weighted blocks 3-4  34  0.092  0.605 -0.421  0.499 -0.166  0.347
+46                                             EXPL frontal alpha (pre-rest) vs weight dummy coefficient  34  0.198  0.261 -0.233  0.526  0.203  0.249
+47                                             EXPL frontal delta (pre-rest) vs weight dummy coefficient  34  0.392  0.022  0.142  0.580  0.394  0.021
+48                                EXPL frontal alpha (pre-rest) vs washout cost (first10 b5 - last10 b4)  34 -0.124  0.484 -0.432  0.261 -0.032  0.856
+49                                EXPL frontal delta (pre-rest) vs washout cost (first10 b5 - last10 b4)  34 -0.136  0.442 -0.482  0.260 -0.124  0.484
+50                EXPL frontal alpha (pre-rest) vs MEAN performance trials 1-100 (paper's skill measure)  34  0.028  0.876 -0.324  0.330 -0.037  0.834
+51                EXPL frontal delta (pre-rest) vs MEAN performance trials 1-100 (paper's skill measure)  34  0.111  0.531 -0.406  0.593  0.246  0.160
+52                                          EXPL frontal alpha (pre-rest) vs baseline perf (trials 1-10)  34  0.071  0.690 -0.222  0.357  0.139  0.432
+53                                          EXPL frontal delta (pre-rest) vs baseline perf (trials 1-10)  34 -0.017  0.922 -0.422  0.420  0.066  0.710
+54                                   EXPL frontal alpha (block-1 trial baseline) vs linear slope block 1  34 -0.100  0.575 -0.332  0.168 -0.022  0.901
+55                                               EXPL posterior alpha (pre-rest) vs linear slope block 1  34 -0.101  0.568 -0.425  0.240 -0.052  0.768
+56                        EXPL frontal alpha (block-1 trial baseline) vs gain (trials 81-100 minus 1-10)  34 -0.114  0.522 -0.368  0.161 -0.103  0.563
+57                                    EXPL posterior alpha (pre-rest) vs gain (trials 81-100 minus 1-10)  34 -0.152  0.389 -0.470  0.179 -0.156  0.378
+58           EXPL frontal alpha (block-1 trial baseline) vs ln-trial slope all 250 trials + weight dummy  34 -0.300  0.085 -0.519 -0.043 -0.309  0.076
+59                       EXPL posterior alpha (pre-rest) vs ln-trial slope all 250 trials + weight dummy  34 -0.417  0.014 -0.630 -0.162 -0.420  0.013
+60                               EXPL frontal alpha (block-1 trial baseline) vs block5 minus block1 mean  34 -0.303  0.082 -0.525 -0.050 -0.394  0.021
+61                                           EXPL posterior alpha (pre-rest) vs block5 minus block1 mean  34 -0.398  0.020 -0.621 -0.151 -0.383  0.025
+62              EXPL frontal alpha (block-1 trial baseline) vs ln-trial slope within weighted blocks 3-4  34 -0.000  1.000 -0.339  0.321 -0.124  0.485
+63                          EXPL posterior alpha (pre-rest) vs ln-trial slope within weighted blocks 3-4  34 -0.158  0.372 -0.414  0.146 -0.104  0.559
+64  EXPL frontal alpha (block-1 trial baseline) vs MEAN performance trials 1-100 (paper's skill measure)  34 -0.088  0.622 -0.389  0.192 -0.131  0.460
+65              EXPL posterior alpha (pre-rest) vs MEAN performance trials 1-100 (paper's skill measure)  34  0.081  0.649 -0.259  0.387 -0.013  0.942
+66                                                                        baseline perf vs primary slope  34 -0.630  0.000 -0.847 -0.321 -0.620  0.000
+67                                                      SENS primary after robust |z|<3 exclusion (n=34)  34 -0.169  0.340 -0.441  0.128 -0.193  0.273
+alpha {'n': 34, 'r2': np.float64(0.028529495639387004), 'beta': {'const': 0.0, 'rest_frontal_alpha': -0.1689}, 'p': {'const': 1.0, 'rest_frontal_alpha': 0.3396}, 'ci': {'const': [-0.35, 0.35], 'rest_frontal_alpha': [-0.524, 0.186]}}
+alpha+baseline {'n': 34, 'r2': np.float64(0.41219650248567163), 'beta': {'const': 0.0, 'rest_frontal_alpha': -0.1249, 'baseline_perf': -0.621}, 'p': {'const': 1.0, 'rest_frontal_alpha': 0.3725, 'baseline_perf': 0.0001}, 'ci': {'const': [-0.277, 0.277], 'rest_frontal_alpha': [-0.406, 0.157], 'baseline_perf': [-0.903, -0.339]}}
+alpha+baseline+age {'n': 34, 'r2': np.float64(0.41547138852629706), 'beta': {'const': 0.0, 'rest_frontal_alpha': -0.1373, 'baseline_perf': -0.6173, 'age': -0.0586}, 'p': {'const': 1.0, 'rest_frontal_alpha': 0.3451, 'baseline_perf': 0.0001, 'age': 0.6847}, 'ci': {'const': [-0.281, 0.281], 'rest_frontal_alpha': [-0.43, 0.155], 'baseline_perf': [-0.904, -0.331], 'age': [-0.351, 0.233]}}
+delta+baseline {'n': 34, 'r2': np.float64(0.39767477729510103), 'beta': {'const': 0.0, 'rest_frontal_delta': -0.0317, 'baseline_perf': -0.6304}, 'p': {'const': 1.0, 'rest_frontal_delta': 0.8218, 'baseline_perf': 0.0001}, 'ci': {'const': [-0.28, 0.28], 'rest_frontal_delta': [-0.316, 0.253], 'baseline_perf': [-0.915, -0.346]}}
+alpha+delta+baseline {'n': 34, 'r2': np.float64(0.41228871074386586), 'beta': {'const': 0.0, 'rest_frontal_alpha': -0.1232, 'rest_frontal_delta': -0.0098, 'baseline_perf': -0.6213}, 'p': {'const': 1.0, 'rest_frontal_alpha': 0.3946, 'rest_frontal_delta': 0.9458, 'baseline_perf': 0.0001}, 'ci': {'const': [-0.282, 0.282], 'rest_frontal_alpha': [-0.414, 0.168], 'rest_frontal_delta': [-0.3, 0.281], 'baseline_perf': [-0.908, -0.335]}}
+tb_alpha+baseline {'n': 34, 'r2': np.float64(0.40111872962535555), 'beta': {'const': 0.0, 'tb_frontal_alpha': -0.0667, 'baseline_perf': -0.6282}, 'p': {'const': 1.0, 'tb_frontal_alpha': 0.6348, 'baseline_perf': 0.0001}, 'ci': {'const': [-0.279, 0.279], 'tb_frontal_alpha': [-0.35, 0.217], 'baseline_perf': [-0.912, -0.345]}}
+alpha chanmap: max |r| 0.332 at Iz, min p 0.0548, min q 0.898, min p_maxperm 0.298
+delta chanmap: max |r| 0.235 at Fpz, min p 0.2204, min q 0.997, min p_maxperm 0.832
+pre-rest frontal alpha split-half (odd/even 2-s windows) r=0.996, SB=0.998
+pre vs post rest frontal alpha (test-retest across ~1 h of task) r=0.954; mean change post-pre +0.057 log10 units, Wilcoxon p=0.00205
+pre-rest vs block-1 trial-baseline frontal alpha r=0.739
+primary slope split-half (odd/even trials) r=0.683, SB=0.812
+power (two-sided .05) to detect r=0.5 at n=34: 0.86
+power (two-sided .05) to detect r=0.3 at n=34: 0.41
+min detectable |r| at 80% power, n=34: 0.46
+mean log10 alpha frontal -0.035, posterior 0.188; frontal-posterior r=0.91
+bad channels per subject: median 1.5 max 10 ; subjects with any frontal-ROI channel bad: {'S33': ['AF4', 'F4']}
+clean rest windows (of 299): median 270.0 min 151 ; block-1 trial-baseline trials used: median 46.5 min 36
+done

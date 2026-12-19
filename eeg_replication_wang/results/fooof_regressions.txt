@@ -1,0 +1,15 @@
+==== frontal (n=39) ====
+corr offset~exponent r = 0.80
+slope ~ offset + exponent + periodic_alpha: R2=0.309; offset b=0.82 p=0.001; exponent b=-0.88 p=0.001; periodic_alpha b=0.20 p=0.179
+slope ~ ap_at10 + exponent + periodic_alpha: R2=0.309; ap_at10 b=0.49 p=0.001; exponent b=-0.21 p=0.157; periodic_alpha b=0.20 p=0.179
+slope ~ ap_at10 + periodic_alpha: R2=0.268; ap_at10 b=0.50 p=0.001; periodic_alpha b=0.15 p=0.310
+==== all channels (n=39) ====
+corr offset~exponent r = 0.75
+slope ~ offset + exponent + periodic_alpha: R2=0.224; offset b=0.49 p=0.036; exponent b=-0.50 p=0.033; periodic_alpha b=0.33 p=0.040
+slope ~ ap_at10 + exponent + periodic_alpha: R2=0.224; ap_at10 b=0.32 p=0.036; exponent b=-0.14 p=0.389; periodic_alpha b=0.33 p=0.040
+slope ~ ap_at10 + periodic_alpha: R2=0.208; ap_at10 b=0.33 p=0.034; periodic_alpha b=0.29 p=0.057
+==== T7 (n=35) ====
+corr offset~exponent r = 0.87
+slope ~ offset + exponent + periodic_alpha: R2=0.362; offset b=0.91 p=0.005; exponent b=-0.96 p=0.007; periodic_alpha b=0.56 p=0.007
+slope ~ ap_at10 + exponent + periodic_alpha: R2=0.362; ap_at10 b=0.46 p=0.005; exponent b=-0.11 p=0.578; periodic_alpha b=0.56 p=0.007
+slope ~ ap_at10 + periodic_alpha: R2=0.355; ap_at10 b=0.46 p=0.004; periodic_alpha b=0.49 p=0.002

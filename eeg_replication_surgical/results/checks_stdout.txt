@@ -1,0 +1,70 @@
+[rel] frontal rel. alpha split-half (odd/even 2-s epochs) r=0.995, Spearman-Brown=0.998, n=20
+[rel] attempt-1 rel. frontal alpha, correlation between tasks (different recordings, same visit):
+task     1     2     3
+task                  
+1     1.00  0.75  0.70
+2     0.75  1.00  0.88
+3     0.70  0.88  1.00
+[rel] Cronbach alpha of the 3-task mean predictor = 0.908 (n=21)
+[rel] attempt-1 ABSOLUTE frontal alpha, between-task correlation (shows the scaling problem):
+task     1     2     3
+task                  
+1     1.00  0.74  0.69
+2     0.74  1.00  0.86
+3     0.69  0.86  1.00
+[rel] task-wise z-slope correlations between tasks:
+task     1     2     3
+task                  
+1     1.00  0.10  0.01
+2     0.10  1.00 -0.11
+3     0.01 -0.11  1.00
+ n pairs: [[20, 19, 18], [19, 19, 18], [18, 18, 18]]
+[rel] Cronbach alpha of 3-task composite slope = 0.059 (n complete=18)
+[power] n=20, r=0.5: power (two-sided .05) = 0.62
+[power] n=20, r=0.3: power (two-sided .05) = 0.25
+[power] n=25, r=0.5: power (two-sided .05) = 0.73
+[power] n=25, r=0.3: power (two-sided .05) = 0.31
+[power] MDE r at 80% power, n=20: 0.59
+[ceiling] subject-tasks with first attempt >= 90% of max: 5 of 57; >= 80%: 6
+[learning] task 1 (peg): n=20, mean raw slope=0.670/attempt (SD 0.433), one-sample t p=0.0000; r(first score, slope)=-0.48
+[learning] task 2 (cut): n=19, mean raw slope=0.305/attempt (SD 0.246), one-sample t p=0.0000; r(first score, slope)=-0.18
+[learning] task 3 (suture): n=18, mean raw slope=0.748/attempt (SD 0.733), one-sample t p=0.0005; r(first score, slope)=-0.41
+[learning] mean score by task x attempt:
+       mean               count            
+task      1      2      3     1     2     3
+att                                        
+1     11.54  13.56  29.36  25.0  25.0  25.0
+2     12.88  13.94  30.38  25.0  25.0  25.0
+3     12.62  13.66  29.94  20.0  19.0  17.0
+4     13.61  13.74  30.35  19.0  19.0  17.0
+5     13.71  14.05  31.20  19.0  19.0  15.0
+6       NaN    NaN  21.50   NaN   NaN   1.0
+[sanity] mean rel. alpha frontal=-0.179, posterior=-0.110, paired t p=0.0142; r(frontal,posterior)=0.96
+[QC] attempt-1 files: 75; raw-like export 36, filtered-like 39; files with no usable frontal value: 6; frontal fallback used: 6
+[QC] good channels per attempt-1 file: median 84, range 0-123; canonical frontal channels per file: median 5
+[QC] all files: 315; raw-like 172
+[QC] per-subject regime of attempt-1 files (1=raw-like):
+subj   1    2    3    4    5    6    7    8    9    10   11   12   13   14   15   16   17   18   19   20   21   22   23   24   25
+task                                                                                                                             
+1     1.0  1.0  1.0  1.0  1.0  0.0  0.0  0.0  1.0  0.0  0.0  0.0  1.0  1.0  1.0  0.0  1.0  1.0  0.0  0.0  1.0  0.0  0.0  0.0  0.0
+2     1.0  1.0  1.0  1.0  1.0  0.0  0.0  0.0  1.0  0.0  0.0  0.0  1.0  1.0  1.0  0.0  1.0  1.0  0.0  0.0  1.0  0.0  0.0  0.0  0.0
+3     1.0  1.0  1.0  1.0  1.0  0.0  0.0  0.0  1.0  0.0  0.0  0.0  1.0  1.0  1.0  0.0  1.0  1.0  0.0  0.0  1.0  0.0  0.0  0.0  0.0
+[QC] spectral exponent 2-40 Hz attempt-1 files: median -1.34, range -3.47..-0.25
+[dur] attempt durations (s): median 179, range 59-1048; total EEG per subject (min) median 41.8
+[table] wrote subject_table.csv with 25 rows; primary-analysable rows: 20
+[RAS] rows=1649, subjects=25, tasks=27; tries>2 rows=308
+[RAS] sex/age per subject identical to FLS dataset: True
+[RAS] mean raw gain try2-try1 = 5.43 points (SD 12.46); r(first, gain) across subject-tasks = -0.54
+[RAS] gain split-half (odd/even tasks) r=0.11, SB=0.19
+[RAS] regression gain ~ alpha + base + exp: {'n': 24, 'r2': np.float64(0.452), 'beta': {'const': 0.0, 't1_frontal_alpha': -0.011, 'ras_base': -0.639, 'log_ras': -0.077}, 'p': {'const': 1.0, 't1_frontal_alpha': 0.9512, 'ras_base': 0.0029, 'log_ras': 0.6922}, 'ci': {'const': [np.float64(-0.338), np.float64(0.338)], 't1_frontal_alpha': [np.float64(-0.389), np.float64(0.367)], 'ras_base': [np.float64(-1.032), np.float64(-0.245)], 'log_ras': [np.float64(-0.475), np.float64(0.322)]}}
+                                                                            analysis   n      r      p  ci_lo  ci_hi    rho  p_rho
+0  RAS-EXPL prereg: RAS task1 try1 rel. frontal alpha vs RAS mean z gain (try2-try1)  24  0.227  0.287 -0.156  0.577  0.184  0.389
+1                     RAS-EXPL mean of tasks 1-3 try1 rel. frontal alpha vs RAS gain  24  0.198  0.354 -0.226  0.580  0.156  0.468
+2                                      RAS-EXPL task1 rel. frontal delta vs RAS gain  24 -0.279  0.187 -0.599  0.074 -0.240  0.259
+3                                  RAS-EXPL task1 ABSOLUTE frontal alpha vs RAS gain  24 -0.247  0.244 -0.526  0.049 -0.103  0.630
+4                                 CROSS FLS attempt-1 rel. frontal alpha vs RAS gain  25 -0.189  0.367 -0.592  0.408 -0.012  0.956
+5                                    CROSS RAS task1 rel. frontal alpha vs FLS slope  19 -0.333  0.164 -0.650  0.096 -0.305  0.204
+6                         CROSS predictor consistency: RAS vs FLS rel. frontal alpha  24  0.534  0.007  0.245  0.813  0.621  0.001
+7                                   CROSS outcome consistency: RAS gain vs FLS slope  20 -0.204  0.389 -0.615  0.255 -0.316  0.175
+8                                                      RAS baseline (try1 z) vs gain  25 -0.668  0.000 -0.834 -0.396 -0.592  0.002
+[RAS] task1 try1 files regime raw-like: 11/24

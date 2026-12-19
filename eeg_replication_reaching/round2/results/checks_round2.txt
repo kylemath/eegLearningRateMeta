@@ -1,0 +1,21 @@
+chanmap lm: r range -0.374..0.114 (max |r| at Iz), channels r>0: 11/118, min p 0.0295, min q 0.983, min p_maxperm 0.211; partial r range -0.259..0.044, min partial q 0.984
+chanmap car: r range -0.333..0.130 (max |r| at Iz), channels r>0: 16/118, min p 0.0540, min q 0.847, min p_maxperm 0.312; partial r range -0.294..0.093, min partial q 0.968
+split-half (odd/even windows) all-ch LM alpha r=0.998, SB=0.999
+corr(alpha_all_mastoid, alpha_all_car) = 0.990
+corr(alpha_F3_mastoid, alpha_F3_car) = 0.960
+corr(alpha_frontal_mastoid, alpha_frontal_car) = 0.962
+corr(alpha_all_mastoid, alpha_F3_mastoid) = 0.961
+corr(alpha_all_mastoid, alpha_all_tb_lm) = 0.878
+corr(alpha_all_mastoid, alpha_all_post_mastoid) = 0.878
+corr(alpha_all_mastoid, ap_offset_all) = 0.515
+corr(alpha_all_mastoid, ap_at10_all) = 0.575
+corr(alpha_all_mastoid, periodic_alpha_all) = 0.802
+corr(ap_offset_all, ap_exponent_all) = 0.914
+mean all-ch log10 7-12 power: LM 0.232, CAR -0.016; F3: LM 0.326, CAR -0.042
+post-pre all-ch LM alpha change +0.070, Wilcoxon p=0.00384
+FOOOF median R2: LM 0.986, CAR 0.990
+reference pairs used: {'linked mastoids (TP9+TP10)/2; recorded ref TPP9h': 34}
+block-1 trial-baseline trials kept: median 46.0, min 35.0; clean pre-rest windows median 270.0, min 151.0
+power to detect partial r=0.39 at n=34: 0.62
+power to detect partial r=0.46 at n=34: 0.78
+power to detect partial r=0.3 at n=34: 0.40

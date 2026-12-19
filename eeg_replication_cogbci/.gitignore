@@ -1,0 +1,6 @@
+data/
+feats/
+*.fdt
+*.set
+extract*.log
+rec.json

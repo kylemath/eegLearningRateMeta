@@ -1,0 +1,42 @@
+primary slope split-half (odd/even runs) n=39 r=0.43, Spearman-Brown=0.60
+frontal alpha split-half trials r=0.98, SB=0.99; mean frontal log alpha=3.16, posterior=3.34, frontal-posterior corr=0.94
+frontal alpha primary vs frontal_alpha_run0: r=0.66 (n=29)
+frontal alpha primary vs frontal_alpha_sess1all: r=0.92 (n=39)
+frontal alpha primary vs frontal_alpha_first2: r=0.98 (n=39)
+MDE r (80% power, n=39): 0.44
+power for r=0.5 at n=39: 0.91
+power for r=0.3 at n=39: 0.46
+power for r=.5 within BCI2000Control (n=8): 0.23
+mean slope 0.72 pp/session, t vs 0 p=0.01834
+                mean   std  count
+group                            
+BCI2000Control  0.26  2.13      8
+EEGNetControl   0.32  1.10      8
+JointLearning   1.47  1.99     15
+TactileControl  0.17  1.56      8
+group ANOVA on slope p=0.2511
+group ANOVA on frontal alpha p=0.6203
+                mean   std
+group                     
+BCI2000Control  3.06  0.24
+EEGNetControl   3.14  0.20
+JointLearning   3.25  0.42
+TactileControl  3.10  0.42
+valid runs per subject: {10.0: 39}
+mean primary-run PVC by group x run:
+ x                 1     2     3     4     5     6     7     8     9     10
+group                                                                     
+BCI2000Control  63.6  50.2  57.2  60.4  56.8  49.7  61.6  56.1  56.5  64.5
+EEGNetControl   56.6  52.3  53.4  58.9  56.7  49.7  54.7  55.1  56.7  60.3
+JointLearning   65.8  62.8  77.8  81.7  78.2  72.6  70.5  75.9  79.8  84.9
+TactileControl  64.9  55.1  69.4  70.3  61.6  53.4  55.7  66.5  67.7  65.6
+mean 2D PVC by group x session:
+ sess               3     4     5     6     8
+group                                       
+BCI2000Control   NaN  34.5  39.6  41.4  52.0
+EEGNetControl   61.1  40.2  43.0  45.8   NaN
+JointLearning   80.9  70.8  73.1  76.2  82.0
+TactileControl  65.1  45.2  42.2  41.2  39.8
+slope: mean 0.72, t vs 0 p=0.0183, n=39
+slope_oacc: mean 0.48, t vs 0 p=0.00784, n=39
+slope_2D: mean -1.92, t vs 0 p=0.128, n=30

@@ -1,0 +1,7 @@
+data/
+feats/
+*.zip
+*.mat
+*.dat
+*.log
+art.json

@@ -1,0 +1,22 @@
+=== primary_source ===
+       dataset  n      r     p       family
+       Stieger 62  0.037 0.774          BCI
+           Kim 33  0.165 0.358          BCI
+       Forenzo 25  0.061 0.773          BCI
+          Wang 39  0.471 0.002          BCI
+COG-BCI (MATB) 29  0.015 0.938 complex task
+Surgical (FLS) 20  0.066 0.784  motor skill
+Reaching (VML) 34 -0.169 0.340  motor skill
+{"r": 0.10370347880617335, "lo": -0.060305180151093124, "hi": 0.2622599603857582, "p": 0.21482555534135395} I2=0.33 Q_p=0.18
+non-BCI only: {"r": -0.050976573821401513, "lo": -0.271855371436917, "hi": 0.17500441348664333, "p": 0.6607358028794343}
+=== task_eeg ===
+       dataset  n      r     p       family
+       Stieger 62  0.037 0.774          BCI
+           Kim 33  0.343 0.051          BCI
+       Forenzo 25  0.061 0.773          BCI
+          Wang 39  0.471 0.002          BCI
+COG-BCI (MATB) 29 -0.077 0.693 complex task
+Surgical (FLS) 20  0.066 0.784  motor skill
+Reaching (VML) 34 -0.082 0.644  motor skill
+{"r": 0.13102378576592366, "lo": -0.042037425664453475, "hi": 0.29645175252271705, "p": 0.13734011024229895} I2=0.40 Q_p=0.13
+non-BCI only: {"r": -0.04639170845940605, "lo": -0.26759396285190395, "hi": 0.17945581566354565, "p": 0.6896255814622032}

@@ -1,0 +1,21 @@
+n subjects 34
+valid (non-empty, <=10 s) trials per subject in trials 1-100: median 97.0 min 74
+trials retained after 3SD trim, blocks 1-2: mean 93.1 min 74.0
+subject mean NARJ (trials 1-100), paper reports cluster ~ -7.75: median -7.70, range -8.29..-6.30
+slope_log12            mean +0.1946 sd 0.1994 median +0.2040 t=5.69 p=2.4e-06 n=34
+slope_lin_b1           mean +0.0124 sd 0.0124 median +0.0134 t=5.81 p=1.69e-06 n=34
+slope_lin12            mean +0.0044 sd 0.0060 median +0.0050 t=4.23 p=0.000175 n=34
+slope_log_b1           mean +0.2680 sd 0.2128 median +0.2878 t=7.34 p=1.97e-08 n=34
+gain12                 mean +0.5579 sd 0.6368 median +0.5361 t=5.11 p=1.34e-05 n=34
+slope_log_all_wdummy   mean +0.1604 sd 0.1372 median +0.1569 t=6.82 p=8.94e-08 n=34
+gain_b5_b1             mean +0.3217 sd 0.3676 median +0.2733 t=5.10 p=1.36e-05 n=34
+weight_effect          mean -0.0641 sd 0.1389 median -0.0324 t=-2.69 p=0.0111 n=34
+weight_cost            mean -0.0668 sd 0.4300 median -0.0650 t=-0.91 p=0.371 n=34
+weight_adapt_slope     mean +0.0644 sd 0.1454 median +0.0364 t=2.58 p=0.0144 n=34
+baseline_perf          mean +7.1345 sd 0.5183 median +7.2408 t=80.27 p=2.04e-39 n=34
+mean_perf12            mean +7.6226 sd 0.4552 median +7.7016 t=97.65 p=3.25e-42 n=34
+exp_tau                mean +66.0608 sd 154.9612 median +8.2430 t=2.49 p=0.0182 n=34
+exp_A                  mean +1.7494 sd 3.3907 median +1.3886 t=3.01 p=0.005 n=34
+split-half (odd/even trials) reliability of primary slope: r=0.68, Spearman-Brown=0.81
+corr(baseline_perf, slope_log12) r=-0.63
+corr(slope_log12, slope_lin_b1) r=0.84; corr(slope_log12, gain12) r=0.95

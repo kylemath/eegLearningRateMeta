@@ -1,0 +1,47 @@
+PerformanceScores rows whose EEG-file key disagrees with Subject/Task/Try columns: 111 (scores keyed by EEG file name)
+EDF header dates (export dates, not recording dates): {'21.07.22': 314, '19.07.22': 1}
+PRIMARY {'analysis': 'PRIMARY rel. frontal alpha (attempt-1 mean over tasks) vs mean task-wise z-slope (>=3 attempts)', 'n': 20, 'r': np.float64(-0.2034), 'p': np.float64(0.3896), 'ci_lo': np.float64(-0.6282), 'ci_hi': np.float64(0.2737), 'rho': np.float64(-0.2722), 'p_rho': np.float64(0.2457)}
+                                                                                           analysis   n      r      p  ci_lo  ci_hi    rho  p_rho
+0   PRIMARY rel. frontal alpha (attempt-1 mean over tasks) vs mean task-wise z-slope (>=3 attempts)  20 -0.203  0.390 -0.628  0.274 -0.272  0.246
+1                SENS absolute log10 frontal alpha (original prereg definition; scaling-confounded)  20  0.066  0.784 -0.273  0.409  0.024  0.920
+2                                                                    EXPL frontal_alpha713 vs slope  20 -0.183  0.440 -0.618  0.305 -0.263  0.262
+3                                                                            EXPL Fz_alpha vs slope  17 -0.109  0.678 -0.575  0.368 -0.199  0.445
+4                                                                       EXPL frontal_delta vs slope  20  0.387  0.092 -0.028  0.728  0.344  0.137
+5                                                                     EXPL posterior_alpha vs slope  19 -0.137  0.575 -0.597  0.313 -0.281  0.244
+6                                                                            EXPL mu_alpha vs slope  17  0.013  0.960 -0.542  0.529 -0.066  0.801
+7                                                                   EXPL frontal_delta_abs vs slope  20  0.113  0.634 -0.235  0.514  0.119  0.618
+8                                                                 EXPL posterior_alpha_abs vs slope  19  0.051  0.835 -0.325  0.425  0.009  0.972
+9                                      EXPL peg-transfer attempt-1 only rel. frontal alpha vs slope  19 -0.381  0.108 -0.720  0.086 -0.381  0.108
+10                                                                   EXPL frontal alpha vs logslope  20 -0.200  0.398 -0.621  0.284 -0.268  0.254
+11                                                                   EXPL frontal delta vs logslope  20  0.391  0.089 -0.029  0.727  0.392  0.087
+12                                                                       EXPL frontal alpha vs diff  20 -0.227  0.335 -0.610  0.245 -0.293  0.210
+13                                                                       EXPL frontal delta vs diff  20  0.369  0.109 -0.009  0.694  0.426  0.061
+14                                                                      EXPL frontal alpha vs hgain  20  0.032  0.893 -0.442  0.598  0.117  0.622
+15                                                                      EXPL frontal delta vs hgain  20  0.217  0.359 -0.261  0.596  0.158  0.506
+16                                                                 EXPL frontal alpha vs time_slope  20  0.136  0.568 -0.238  0.460  0.084  0.724
+17                                                                 EXPL frontal delta vs time_slope  20 -0.107  0.655 -0.541  0.310 -0.075  0.753
+18                                                        EXPL frontal alpha vs raw slope, task peg  20  0.091  0.702 -0.397  0.591  0.117  0.622
+19                                                        EXPL frontal alpha vs raw slope, task cut  19 -0.404  0.087 -0.667 -0.077 -0.427  0.068
+20                                                     EXPL frontal alpha vs raw slope, task suture  18 -0.014  0.956 -0.648  0.454 -0.154  0.542
+21                                            EXPL incl. 2-attempt subjects (>=2 attempts per task)  25 -0.168  0.423 -0.425  0.141 -0.305  0.139
+22                                            EXPL within export regime raw-like (subject-majority)  12 -0.147  0.648 -0.780  0.489 -0.196  0.542
+23                                       EXPL within export regime filtered-like (subject-majority)   8 -0.271  0.515 -0.803  0.718 -0.262  0.531
+24                                     EXPL excluding subjects with any first attempt >= 90% of max  15 -0.144  0.609 -0.676  0.429 -0.193  0.491
+25                                                                      EXPL novices (pre-med) only  11  0.215  0.525 -0.639  0.707  0.073  0.832
+26                                                                                EXPL trained only   9 -0.517  0.154 -0.883  0.091 -0.567  0.112
+27                                                             baseline perf (attempt-1 z) vs slope  20 -0.381  0.097 -0.668 -0.085 -0.415  0.069
+28                                                                           log RAS hours vs slope  20 -0.121  0.612 -0.599  0.296 -0.106  0.656
+29                                                                   frontal alpha vs baseline perf  20  0.452  0.045 -0.055  0.784  0.432  0.057
+30                                                                       frontal alpha vs mean perf  20  0.458  0.042 -0.057  0.798  0.418  0.067
+31                                                              frontal alpha vs export regime (QC)  20 -0.068  0.775 -0.545  0.356 -0.071  0.767
+REG alpha {'n': 20, 'r2': np.float64(0.041), 'beta': {'const': -0.0, 'frontal_alpha': -0.203}, 'p': {'const': 1.0, 'frontal_alpha': 0.3896}, 'ci': {'const': [np.float64(-0.473), np.float64(0.473)], 'frontal_alpha': [np.float64(-0.688), np.float64(0.281)]}}
+REG alpha+base {'n': 20, 'r2': np.float64(0.147), 'beta': {'const': -0.0, 'frontal_alpha': -0.039, 'baseline_perf': -0.364}, 'p': {'const': 1.0, 'frontal_alpha': 0.8782, 'baseline_perf': 0.1659}, 'ci': {'const': [np.float64(-0.461), np.float64(0.461)], 'frontal_alpha': [np.float64(-0.569), np.float64(0.491)], 'baseline_perf': [np.float64(-0.894), np.float64(0.166)]}}
+REG alpha+base+exp {'n': 20, 'r2': np.float64(0.147), 'beta': {'const': -0.0, 'frontal_alpha': -0.031, 'baseline_perf': -0.381, 'log_ras': 0.034}, 'p': {'const': 1.0, 'frontal_alpha': 0.9092, 'baseline_perf': 0.2095, 'log_ras': 0.8976}, 'ci': {'const': [np.float64(-0.477), np.float64(0.477)], 'frontal_alpha': [np.float64(-0.595), np.float64(0.534)], 'baseline_perf': [np.float64(-0.999), np.float64(0.237)], 'log_ras': [np.float64(-0.517), np.float64(0.585)]}}
+REG alpha+base+exp+age {'n': 20, 'r2': np.float64(0.187), 'beta': {'const': -0.0, 'frontal_alpha': -0.112, 'baseline_perf': -0.36, 'log_ras': 0.091, 'age': -0.223}, 'p': {'const': 1.0, 'frontal_alpha': 0.6999, 'baseline_perf': 0.2415, 'log_ras': 0.742, 'age': 0.404}, 'ci': {'const': [np.float64(-0.484), np.float64(0.484)], 'frontal_alpha': [np.float64(-0.718), np.float64(0.495)], 'baseline_perf': [np.float64(-0.989), np.float64(0.269)], 'log_ras': [np.float64(-0.486), np.float64(0.667)], 'age': [np.float64(-0.776), np.float64(0.33)]}}
+REG alpha+base+trained {'n': 20, 'r2': np.float64(0.15), 'beta': {'const': -0.0, 'frontal_alpha': -0.04, 'baseline_perf': -0.336, 'trained': -0.061}, 'p': {'const': 1.0, 'frontal_alpha': 0.8796, 'baseline_perf': 0.2532, 'trained': 0.8143}, 'ci': {'const': [np.float64(-0.476), np.float64(0.476)], 'frontal_alpha': [np.float64(-0.588), np.float64(0.508)], 'baseline_perf': [np.float64(-0.937), np.float64(0.265)], 'trained': [np.float64(-0.608), np.float64(0.485)]}}
+REG alpha+base+exp+regime {'n': 20, 'r2': np.float64(0.192), 'beta': {'const': -0.0, 'frontal_alpha': 0.001, 'baseline_perf': -0.419, 'log_ras': 0.002, 'regime_raw': 0.22}, 'p': {'const': 1.0, 'frontal_alpha': 0.9971, 'baseline_perf': 0.1772, 'log_ras': 0.9929, 'regime_raw': 0.3756}, 'ci': {'const': [np.float64(-0.482), np.float64(0.482)], 'frontal_alpha': [np.float64(-0.574), np.float64(0.576)], 'baseline_perf': [np.float64(-1.05), np.float64(0.212)], 'log_ras': [np.float64(-0.56), np.float64(0.564)], 'regime_raw': [np.float64(-0.293), np.float64(0.732)]}}
+REG abs_alpha+base+exp {'n': 20, 'r2': np.float64(0.157), 'beta': {'const': -0.0, 'frontal_alpha_abs': -0.113, 'baseline_perf': -0.441, 'log_ras': 0.028}, 'p': {'const': 1.0, 'frontal_alpha_abs': 0.6627, 'baseline_perf': 0.1209, 'log_ras': 0.9118}, 'ci': {'const': [np.float64(-0.474), np.float64(0.474)], 'frontal_alpha_abs': [np.float64(-0.654), np.float64(0.427)], 'baseline_perf': [np.float64(-1.011), np.float64(0.13)], 'log_ras': [np.float64(-0.508), np.float64(0.564)]}}
+REG delta+base+exp {'n': 20, 'r2': np.float64(0.226), 'beta': {'const': -0.0, 'frontal_delta': 0.298, 'baseline_perf': -0.291, 'log_ras': 0.001}, 'p': {'const': 1.0, 'frontal_delta': 0.2181, 'baseline_perf': 0.2708, 'log_ras': 0.9959}, 'ci': {'const': [np.float64(-0.454), np.float64(0.454)], 'frontal_delta': [np.float64(-0.195), np.float64(0.792)], 'baseline_perf': [np.float64(-0.831), np.float64(0.25)], 'log_ras': [np.float64(-0.513), np.float64(0.516)]}}
+chanmap alpha: n channels tested=121, max|r|=0.42, min p=0.0758, min q=0.961, n FDR<.05=0
+chanmap delta: n channels tested=121, max|r|=0.65, min p=0.0134, min q=0.382, n FDR<.05=0
+n primary 20 subjects excluded: [6, 7, 11, 12, 22]

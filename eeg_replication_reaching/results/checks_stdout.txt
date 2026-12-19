@@ -1,0 +1,10 @@
+pre-rest frontal alpha split-half (odd/even 2-s windows) r=0.996, SB=0.998
+pre vs post rest frontal alpha (test-retest across ~1 h of task) r=0.954; mean change post-pre +0.057 log10 units, Wilcoxon p=0.00205
+pre-rest vs block-1 trial-baseline frontal alpha r=0.739
+primary slope split-half (odd/even trials) r=0.683, SB=0.812
+power (two-sided .05) to detect r=0.5 at n=34: 0.86
+power (two-sided .05) to detect r=0.3 at n=34: 0.41
+min detectable |r| at 80% power, n=34: 0.46
+mean log10 alpha frontal -0.035, posterior 0.188; frontal-posterior r=0.91
+bad channels per subject: median 1.5 max 10 ; subjects with any frontal-ROI channel bad: {'S33': ['AF4', 'F4']}
+clean rest windows (of 299): median 270.0 min 151 ; block-1 trial-baseline trials used: median 46.5 min 36
